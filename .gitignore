@@ -30,3 +30,7 @@ build/
 
 # Excel lock files
 ~$*.xlsx
+
+# Cover letter templates hold your phone and email. cover_example.tex is the shareable one.
+templates/cover_*.tex
+!templates/cover_example.tex

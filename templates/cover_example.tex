@@ -1,0 +1,64 @@
+% Example template with the four macros sponsorjobs fills. No personal data: used by tests.
+% Fill the four macros below per application. Everything else stays.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlist[itemize]{leftmargin=1.2em,itemsep=0.15em,topsep=0.2em}
+
+% ---------- PER-APPLICATION FIELDS ----------
+\newcommand{\Company}{Databricks}
+\newcommand{\Role}{Senior Data Engineer}
+\newcommand{\City}{Amsterdam}
+\newcommand{\Hook}{your Amsterdam engineering hub builds the platform I use every working day at NielsenIQ}
+% ----------------------------------------------
+
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Your Name}}\\[0.15em]
+Senior Data Engineer | AI and Backend Engineer\\[0.15em]
++00 0000000000 | \href{mailto:you@example.com}{you@example.com} |
+\href{https://github.com/you}{github.com/you} |
+\href{https://linkedin.com/in/you}{linkedin.com/in/you}
+\end{center}
+
+\today
+
+Hiring Team, \Company\\
+\City, Netherlands
+
+\textbf{Re: \Role\ application}
+
+Dear Hiring Team,
+
+I am applying for the \Role\ position at \Company\ because \Hook. I am a senior engineer with 5 years of production experience in data engineering, backend systems and LLM applications, currently consulting for NielsenIQ through Persistent Systems, and I am looking to relocate to the Netherlands under the Highly Skilled Migrant route.
+
+\textbf{What I bring}
+
+\begin{itemize}
+  \item \textbf{Data engineering at scale.} At NielsenIQ I engineer PySpark pipelines on Azure Databricks processing 50M+ retail records per run for Bacardi, Unilever, Walmart and Red Bull, and FastAPI services used by 200+ analysts daily. A Snowflake and Spark archival redesign for Sanofi cut processing time by 60\% and SQL calls by 45\%.
+  \item \textbf{Backend systems with real traffic.} At Neosoft I architected the backend of NueGO, India's first intercity electric bus platform: 100K+ monthly active users, 10M+ app installs, 50K+ fare transactions per day on Kafka, with ELK monitoring that cut incident response time by 45\%.
+  \item \textbf{Production AI, not demos.} Through Samniti Technologies, the B2B AI automation consultancy I run, I ship AI agents and agentic workflows for manufacturers in India, the EU and the GCC: a WhatsApp chatbot in 5 languages on LangChain and Qdrant that takes orders and tracks deliveries, RAG knowledge bases seeded by non-technical admins, and KPI dashboards wired to live operations.
+  \item \textbf{Cost and reliability outcomes.} Replaced legacy Salesforce endpoints with a FastAPI microservice (40\% lower latency, USD 12K per year saved); event-driven AWS SQS integration handling 10K+ messages per day with zero data loss.
+\end{itemize}
+
+\textbf{Why the Netherlands and why now}
+
+I work in English-first, remote-first teams today and want to do that in person. I am 26, so the under-30 Highly Skilled Migrant salary threshold applies, there is no labour market test, and I can start within 30 days of visa approval. I did not take the university route; I learned Python on public library computers in Surat and have been shipping production systems for Fortune 500 clients since 2021. Experience letters from every employer are available on request.
+
+I would welcome a 20 minute call to walk through one of these systems in detail, for example the Databricks pipeline design or the multilingual WhatsApp agent, so you can judge the fit directly.
+
+Kind regards,
+
+\textbf{Your Name}\\
+Your City, Country | Open to relocation to \City\\
+\href{https://example.com}{example.com}
+
+\end{document}

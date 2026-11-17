@@ -133,12 +133,15 @@ http:
 drafting:
   model: claude-opus-5-5
   effort: high
-  # Ground truth for the cover letter. Files that do not exist are skipped, so
+  # Ground truth for every draft. Files that do not exist are skipped, so
   # CONTEXT_abroad_job_search.md is picked up as soon as you drop it in the repo root.
   context_files:
     - CONTEXT_abroad_job_search.md
-    - "/Users/alpitmali/Windows/Windows E/latex template/resume_eu.tex"
-    - "/Users/alpitmali/Windows/Windows E/latex template/resume_uae.tex"
+  # The CV each region's draft is checked against (its facts and numbers are allowed).
+  cv_sources:
+    NL: "/Users/alpitmali/Windows/Windows E/latex template/resume_eu.tex"
+    DE: "/Users/alpitmali/Windows/Windows E/latex template/resume_eu.tex"
+    AE: "/Users/alpitmali/Windows/Windows E/latex template/resume_uae.tex"
   cover_templates:
     NL: templates/cover_nl.tex
     DE: templates/cover_de.tex

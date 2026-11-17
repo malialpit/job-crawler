@@ -63,6 +63,8 @@ class DraftingCfg(BaseModel):
     model: str = "claude-opus-5-5"
     effort: Literal["low", "medium", "high", "xhigh", "max"] = "high"
     context_files: list[str] = ["CONTEXT_abroad_job_search.md"]
+    cv_sources: dict[str, str] = {}
+    max_tokens: int = 16000
     cover_templates: dict[str, str] = {
         "NL": "templates/cover_nl.tex",
         "DE": "templates/cover_de.tex",

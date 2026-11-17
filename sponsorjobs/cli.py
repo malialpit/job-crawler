@@ -306,6 +306,58 @@ def show(lead_id: int = typer.Argument(..., help="Lead id from `sponsorjobs lead
                       f"{reason['detail']}", highlight=False, soft_wrap=True)
 
 
+@app.command()
+def draft(lead_id: int = typer.Argument(..., help="Lead id from `sponsorjobs leads`.")) -> None:
+    """Cover letter PDF, referral note and follow-up note into data/leads/<id>/."""
+    import anthropic
+
+    from .drafting import DraftError, draft_lead
+
+    settings = get_settings()
+    init_db(settings)
+    try:
+        with console.status(f"Drafting lead #{lead_id} with {settings.drafting.model} ..."):
+            result = draft_lead(lead_id, settings)
+    except DraftError as exc:
+        console.print(f"[red]Draft failed:[/red] {exc}")
+        raise typer.Exit(1) from exc
+    except anthropic.AuthenticationError as exc:
+        console.print("[red]The Anthropic API rejected the credentials.[/red] Set "
+                      "ANTHROPIC_API_KEY in .env, or run `ant auth login`.")
+        raise typer.Exit(1) from exc
+    except anthropic.APIConnectionError as exc:
+        console.print(f"[red]Could not reach the Anthropic API:[/red] {exc}")
+        raise typer.Exit(1) from exc
+    except anthropic.APIStatusError as exc:
+        console.print(f"[red]Anthropic API error {exc.status_code}:[/red] {exc.message}")
+        raise typer.Exit(1) from exc
+    except TypeError as exc:      # the SDK found no credentials at all
+        if "auth" not in str(exc).lower() and "api_key" not in str(exc).lower():
+            raise
+        console.print("[red]No Anthropic credentials.[/red] Set ANTHROPIC_API_KEY in .env, "
+                      "or run `ant auth login`.")
+        raise typer.Exit(1) from exc
+
+    d = result.draft
+    console.print(f"[green]Drafted[/green] lead #{lead_id} in {result.folder}", highlight=False)
+    console.print(f"  Re: {d.role} at {d.company}, {d.city}", highlight=False)
+    console.print(f"  Hook: because {d.hook}.", highlight=False, soft_wrap=True)
+    if result.pdf:
+        console.print(f"  Cover letter: {result.pdf} ({result.compile_note})", highlight=False)
+    else:
+        console.print(f"  [yellow]No PDF:[/yellow] {result.compile_note}", highlight=False)
+        console.print(f"  The filled LaTeX is at {result.folder / 'cover_letter.tex'}",
+                      highlight=False)
+    console.print(f"  Referral note ({len(d.referral_note)} chars): "
+                  f"{result.folder / 'referral_note.txt'}", highlight=False)
+    console.print(f"  Follow-up note: {result.folder / 'followup_note.txt'}", highlight=False)
+    for note in result.notes:
+        console.print(f"  [yellow]note[/yellow] {note}", highlight=False, soft_wrap=True)
+    if result.ground_missing:
+        console.print(f"  [yellow]Ground truth missing:[/yellow] {', '.join(result.ground_missing)}"
+                      " (drafted from the CV only)", highlight=False)
+
+
 def run_once(settings: Settings) -> None:
     """One daily pass: refresh registers if due, fetch, score."""
     from .pipeline import run_fetch, run_score
