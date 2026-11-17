@@ -445,6 +445,15 @@ def followups(
         console.print(f"  [dim]{sync.message}[/dim]", highlight=False)
 
 
+def _discover_new_seeds(settings: Settings, client: PoliteClient) -> None:
+    """Seeds added to config.yaml since the last run get their ATS discovered."""
+    with session_scope(settings) as session:
+        waiting = session.exec(select(Company).where(
+            Company.is_seed == True, Company.discovered_at == None)).all()  # noqa: E711, E712
+    if waiting:
+        discover_ats_tokens(settings, client)
+
+
 def run_once(settings: Settings) -> None:
     """One daily pass: refresh registers if due, fetch, score."""
     from .pipeline import run_fetch, run_score
@@ -453,6 +462,7 @@ def run_once(settings: Settings) -> None:
     sync_seed_companies(settings)
     with PoliteClient(settings) as client:
         refresh_sponsor_registers(settings, client)
+        _discover_new_seeds(settings, client)
         with console.status("Fetching ..."):
             fetch_stats = run_fetch(settings, client)
     _print_fetch(fetch_stats)
