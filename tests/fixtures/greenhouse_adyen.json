@@ -1,0 +1,399 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/adyen/jobs/6919020",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 3155855,
+   "location": {
+    "name": "Amsterdam"
+   },
+   "metadata": null,
+   "id": 6919020,
+   "updated_at": "2026-11-12T03:21:55-05:00",
+   "requisition_id": "Evergreen 17",
+   "title": "Senior Data Engineer",
+   "pay_input_ranges": [],
+   "company_name": "Adyen",
+   "first_published": "2025-06-27T06:11:52-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;This is Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Senior Data Engineer&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Adyen, we treat data and data artifacts as first-class citizens. They form our backbone and drive the business and product insights we generate. To this end, Adyen is looking for a Senior Data Engineers in Amsterdam. We’re looking for engineers that understand the business context and the data needs behind it, and excel in implementing high-quality data pipelines on our Big Data Platform. As a Senior Data Engineer at Adyen, you will play a crucial role in shaping our data infrastructure and ensuring the seamless flow of data across various systems.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Collaborative Solution Development&lt;/strong&gt;: Engage with a diverse range of stakeholders, including data scientists, analysts, software engineers, product managers, and customers, to understand their requirements and craft effective solutions.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;State-of-the-Art Pipelines and Architecture&lt;/strong&gt;: Design, develop, deploy and operate high-quality production ELT pipelines and data architectures. Integrate data from various sources and formats, ensuring compatibility, consistency, and reliability. Design scalable architectures.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Champion Data Best Practices&lt;/strong&gt;: Proactively establish and advocate for best practices in performance, code quality, data validation, data governance, and discoverability across Adyen through mentoring, training, and knowledge sharing.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;High Quality Data and Code:&lt;/strong&gt; Ensure data is accurate, complete, reliable, relevant, and timely. Implement rigorous testing, monitoring and validation protocols for your code and data, leveraging tools such as Pytest.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Performance Optimization&lt;/strong&gt;: Identify and resolve performance bottlenecks in data pipelines and systems. Optimize query performance and resource utilization to meet SLAs and performance requirements, using technologies such as caching, indexing, partitioning, and other Spark optimizations.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Experienced in Big Data:&lt;/strong&gt; Over 7 years of experience working as a Data Engineer or in a similar role.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Data &amp;amp; Engineering practices:&lt;/strong&gt; You possess an expert-level understanding of both Software and Data Engineering practices.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Technical Super Star:&lt;/strong&gt; Highly proficient in tools and languages such as: Python, PySpark, Airflow, Hadoop, Spark, Kafka, SQL, Git.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Clear Communicator:&lt;/strong&gt; Skilled at articulating complex data-related concepts and outcomes to a diverse range of stakeholders.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Self-starter:&lt;/strong&gt; Capable of independently recognizing opportunities, devising solutions, leading, prioritizing and owning projects.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Innovator:&lt;/strong&gt; You have an experimental mindset with a ‘launch fast and iterate’ mentality.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Data Culture Champion:&lt;/strong&gt; Experienced in fostering a data-centric culture within large, technical organizations and setting standards for excellence and continuous improvement.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Data positions at Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We know companies handle different definitions for their data-related positions, this is for instance dependent on the size of a company. Since the birth of the Data Solution and the growth of all data streams, we categorized and defined all our positions. Have a look at&lt;a href=&quot;https://www.adyen.com/knowledge-hub/roles-scaling-up-data-culture&quot; target=&quot;_blank&quot;&gt; this blogpost&lt;/a&gt; to find out!&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Teams we&#39;re currently hiring for:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Uplift Protect&lt;/li&gt;\n&lt;li&gt;Balance Transactions&lt;/li&gt;\n&lt;li&gt;Payment Lifecycle Data&lt;/li&gt;\n&lt;li&gt;Optimise Interfaces&lt;/li&gt;\n&lt;li&gt;Payment Pricing&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Our Diversity, Equity and Inclusion commitments&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s next?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. &lt;/span&gt;&lt;a href=&quot;https://careers.adyen.com/how-we-hire&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Learn more about our hiring process here&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;. Don’t be afraid to let us know if you need more flexibility.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;This role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 78319,
+     "name": "Data Analytics",
+     "child_ids": [],
+     "parent_id": 78315
+    }
+   ],
+   "offices": [
+    {
+     "id": 5141,
+     "name": "Amsterdam",
+     "location": "Amsterdam",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/6919020/ai_opt_out"
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/adyen/jobs/8105603",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 3511442,
+   "location": {
+    "name": "Amsterdam"
+   },
+   "metadata": null,
+   "id": 8105603,
+   "updated_at": "2026-11-05T07:32:54-05:00",
+   "requisition_id": "JR_5167",
+   "title": "Supply Chain Data Engineer & Integration Manager",
+   "pay_input_ranges": [],
+   "company_name": "Adyen",
+   "first_published": "2026-08-31T04:32:35-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;This is Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.&lt;/span&gt;&lt;/p&gt;\n&lt;h4&gt;&lt;strong&gt;Supply Chain Data Engineer &amp;amp; Integration Specialist, Amsterdam&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;Adyen is looking for a &lt;strong&gt;Supply Chain Data Engineer &amp;amp; Integration Specialist&lt;/strong&gt; to join our team in Amsterdam. This high-impact role is positioned at the center of our operational systems landscape. You will own the technical architecture and data pipelines connecting our new Enterprise Performance Management (EPM) platform, Pigment, with our broader enterprise layers (Workday, Salesforce, Big Data Platform, Looker) and our global third-party logistics (3PL) warehouse networks.&lt;/p&gt;\n&lt;p&gt;This is an exceptional opportunity to build sustainable, long-term technical capability within our Supply Chain function. You will lead the technical integrations for upcoming warehouse expansions in key growth markets, directly enabling business expansion.&lt;/p&gt;\n&lt;h4&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Build &amp;amp; Maintain Data Pipelines:&lt;/strong&gt; Architect, implement, and monitor robust, production-grade data pipelines that feed our planning platforms, ensuring that clean operational data reliably reaches Pigment in the exact shape required.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Industrialize POC Integrations:&lt;/strong&gt; Take our initial automated prototype connections and harden them into scalable, secure, and production-ready enterprise integrations.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Integrate Key Enterprise Systems:&lt;/strong&gt; Establish and maintain seamless system-to-system connections linking Pigment with Workday (Finance &amp;amp; Procurement), Salesforce (CRM), Big Data Platform, and reporting interfaces (Looker).&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Connect Logistics Networks (3PLs):&lt;/strong&gt; Build and maintain direct integrations with external warehouse management systems and global logistics partners (e.g., DHL APIs) to support real-time inventory tracking and automated stock reconciliation.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Drive Data Quality &amp;amp; MDM:&lt;/strong&gt; Work closely with the Central Data Platform team to enforce Master Data Management (MDM) at the source systems before data flows into down-stream planning modules.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Support Global Expansion:&lt;/strong&gt; Serve as the technical integration lead for our global warehouse expansions, ensuring robust local warehouse configurations from day one.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;You have 4+ years of experience in data engineering, backend integration development, or a systems integration role.&lt;/li&gt;\n&lt;li&gt;You are highly motivated, proactive, and a natural problem solver with an eagerness to master supply chain, financial, and warehouse logistics systems.&lt;/li&gt;\n&lt;li&gt;You are highly proficient in database structures, SQL, and programming languages commonly used in data pipelines (e.g., Python, Apache Airflow, PySpark).&lt;/li&gt;\n&lt;li&gt;You have deep experience building API integrations (REST, SOAP), handling data transformation formats (JSON, XML, CSV), and managing enterprise connectors.&lt;/li&gt;\n&lt;li&gt;You bring an architectural mindset. You naturally engineer for pipeline resilience, including automated alerting, transaction retries, error-logging, and comprehensive unit/UAT testing.&lt;/li&gt;\n&lt;li&gt;You have a Data Governance and Architectural Mindset.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;You are a self-starter who actively seeks out inefficiencies, takes technical ownership of solutions, and delivers results without requiring constant hand-holding.&lt;/li&gt;\n&lt;li&gt;You can explain complex data architectures and pipeline failures clearly to operational planners and business stakeholders.&lt;/li&gt;\n&lt;li&gt;You are familiar with numerous AI models and embed AI usage in your daily work.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Our Diversity, Equity and Inclusion commitments&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s next?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. &lt;/span&gt;&lt;a href=&quot;https://careers.adyen.com/how-we-hire&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Learn more about our hiring process here&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;. Don’t be afraid to let us know if you need more flexibility.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;This role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.&lt;/span&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 88855,
+     "name": "Supply Chain",
+     "child_ids": [],
+     "parent_id": 78315
+    }
+   ],
+   "offices": [
+    {
+     "id": 5141,
+     "name": "Amsterdam",
+     "location": "Amsterdam",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/adyen/jobs/8288668",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 3453503,
+   "location": {
+    "name": "Amsterdam"
+   },
+   "metadata": null,
+   "id": 8288668,
+   "updated_at": "2026-11-11T04:04:59-05:00",
+   "requisition_id": "Evergreen 67",
+   "title": "Senior Machine Learning Engineer",
+   "pay_input_ranges": [],
+   "company_name": "Adyen",
+   "first_published": "2026-10-16T06:23:20-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;This is Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Adyen, we’re engineered for ambition. We empower our teams with the culture and support they need to own their careers. The people of Adyen are motivated problem-solvers who tackle unique technical challenges at scale, delivering innovative and ethical solutions to help businesses achieve their ambitions faster.&lt;/p&gt;\n&lt;p&gt;For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Senior Machine Learning Engineer&lt;br&gt;&lt;br&gt;&lt;/strong&gt;Adyen is looking for a Senior Machine Learning Engineer to join our team in Amsterdam, someone with experience of building and operating robust machine learning systems at scale in production environments. You will be responsible for designing, productionizing and maintaining machine learning services that power data products at Adyen.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Teams Currently Hiring:&lt;br&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Identity and Verification Decisioning:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;This is an opportunity to help define how Adyen makes identity decisions at global scale.&lt;/p&gt;\n&lt;p&gt;The team sits at the intersection of machine learning, distributed systems, fraud prevention, compliance, and customer experience. Rather than optimizing isolated models, you&#39;ll help build the intelligence that determines how millions of businesses and individuals are verified throughout their lifecycle.&lt;/p&gt;\n&lt;p&gt;You&#39;ll join a newly formed engineering team, giving you significant influence over the technical direction, architecture, and ML strategy from an early stage. Your work will directly impact fraud prevention, regulatory compliance, operational efficiency, and customer onboarding experience.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Optimise:&lt;/strong&gt;&lt;br&gt;&lt;br&gt;Optimize Intelligence at Adyen is a specialized team of Machine Learning Scientists and Data Analysts focused on maximizing transaction success, minimizing transaction costs, and driving payment performance at a global scale. We build and scale advanced ML/DL solutions that operate over massive, complex decision spaces, determining the optimal path for every single transaction in real time. Our systems evaluate high-dimensional data streams to dynamically select the optimal authentication methods, apply smart payment message optimizations, and orchestrate intelligent transaction routing. Our models live-score millions of daily transactions, balancing coupled cost and performance objectives simultaneously. &lt;br&gt;&lt;br&gt;If you are passionate about solving intricate combinatorial challenges and pushing the boundaries of adaptive decision-making systems, join us in shaping the future of payments.&lt;br&gt;&lt;strong&gt;&lt;br&gt;Account Risk Engine:&lt;br&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The Account Risk Engine is the team behind Adyen’s merchant fraud solutions. As Adyen expands its product lines, robust fraud prevention has become an essential offering, and we’re building a world-class, unified view of risk for our merchants. Machine Learning is what lets us scale it reliably.&amp;nbsp;You’d join a multidisciplinary team where every engineer works with a high level of autonomy, leading projects while supporting colleagues on theirs, and we’re end-to-end responsible for what we build, from talking to stakeholders through to monitoring in production. Challenging the status quo is welcome, and decisions are shared, so everyone has a real voice in our biggest choices.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Payments Core Data - Disputes:&lt;br&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Adyen is building a dispute intelligence function. The team will be building ML and AI applications to make our dispute product more intelligent. We’re looking for someone with an optimization mindset, looking for an opportunity which allows for continuous experimentation and improvement by enriching the algorithms context (structured and unstructured data).&lt;/p&gt;\n&lt;p&gt;The challenge for the person refers to a greenfield opportunity, allowing for Disputes Machine Learning and AI use cases to be built from the ground up. You’ll be working side-by-side with both the Data Engineers and Machine Learning Scientists with respect to disputes data, and with the disputes engineering team who are owning the dispute product as a whole.&lt;br&gt;&lt;strong&gt;&lt;br&gt;AML Tech:&lt;br&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Adyen&#39;s Anti-Money Laundering team processes massive transaction volume to detect complex financial crime and cover a wide range of customer risks. We currently run a hybrid stack of business rules and machine learning models - with a clear mission to systematically reduce our dependence on static rules and transition to a modern, model-first detection engine.&lt;/p&gt;\n&lt;p&gt;As a Senior Machine Learning Engineer, you&#39;ll play a critical role in this evolution. You will architect scalable batch processing pipelines, tackle hard technical challenges like extreme class imbalance and incomplete ground truth, and drive production ML systems that will make financial world safer for everyone.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;In this role, you will:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop and maintain production ML pipelines for data ingestion, training, validation, and deployment. Examples ML domains are: on-line learning algorithms to pick the best optimization decision in a changing environment, clustering algorithms to group customers/shoppers, supervised and semi-supervised learning methods for inference on risk patterns or graph analysis, representation learning for behavior prediction and monitoring, Anti-Money Laundering (AML) systems and real-time anomaly detection based on time-series modeling;&lt;/li&gt;\n&lt;li&gt;Identify and fix performance bottlenecks in ML training and inference (memory consumption, online latency, training time etc.);&lt;/li&gt;\n&lt;li&gt;Collaborate with software engineers to integrate ML solutions into products and services;&lt;/li&gt;\n&lt;li&gt;Collaborate with data scientists to transition research prototypes into scalable solutions;&lt;/li&gt;\n&lt;li&gt;Collaborate with MLOps and platform teams to integrate effectively with current tools, and shape priority for future tools;&lt;/li&gt;\n&lt;li&gt;Support and encourage good engineering practices on product ML teams;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Who You Are:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You have 5+ years of experience as an engineer working in the machine learning domain;&lt;/li&gt;\n&lt;li&gt;You are a strong Python programmer;&lt;/li&gt;\n&lt;li&gt;You have experience with the full machine learning model lifecycle in production flows;&lt;/li&gt;\n&lt;li&gt;You have experience leveraging big data to create the pipelines needed to feed the models with appropriate data;&lt;/li&gt;\n&lt;li&gt;You have a strong understanding of good software engineering practices as well as data engineering and MLOps principles;&lt;/li&gt;\n&lt;li&gt;You have knowledge of data science, statistics and machine learning techniques;&lt;/li&gt;\n&lt;li&gt;You have strong familiarity with the standard data science toolkit in python, such as (py)spark, (Trino) SQL, Tensorflow, PyTorch, XGBoost/LightGBM, Pandas, MLFlow or similar MLOps frameworks, and Airflow;&lt;/li&gt;\n&lt;li&gt;You have knowledge/experience of working with ML infrastructure components with tools such as k8s, docker, airflow, argo-workflows, prometheus, grafana&lt;/li&gt;\n&lt;li&gt;You have an experimental mindset with a launch fast and iterate mentality;&lt;/li&gt;\n&lt;li&gt;You proactively take the lead in projects, from ideation to deployment. You have experience working with a wide range of stakeholders and can clearly communicate complex outcomes over a wide range of audiences.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Nice to Have:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You have experience with distributed GPU compute environments&lt;/li&gt;\n&lt;li&gt;You have experience working with a Machine Learning ‘Feature Store’&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Our Diversity, Equity and Inclusion commitments&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s next?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. &lt;a href=&quot;https://careers.adyen.com/how-we-hire&quot;&gt;Learn more about our hiring process here&lt;/a&gt;. Don’t be afraid to let us know if you need more flexibility.&lt;/p&gt;\n&lt;p&gt;This is a full-time position based in our Amsterdam office, and it requires relocation if you are currently living outside of the Netherlands.&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 8362,
+     "name": "Development",
+     "child_ids": [],
+     "parent_id": 78315
+    }
+   ],
+   "offices": [
+    {
+     "id": 5141,
+     "name": "Amsterdam",
+     "location": "Amsterdam",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8288668/ai_opt_out"
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/adyen/jobs/8232627",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3562497,
+   "location": {
+    "name": "Amsterdam"
+   },
+   "metadata": null,
+   "id": 8232627,
+   "updated_at": "2026-11-09T04:29:04-05:00",
+   "requisition_id": "JR_5531",
+   "title": "Internal Control Specialist - Finance",
+   "pay_input_ranges": [],
+   "company_name": "Adyen",
+   "first_published": "2026-10-16T10:17:57-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;This is Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Internal Control Specialist - Finance&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Adyen is looking for an Internal Control Specialist with a focus on financial risks and controls in our Amsterdam office. You will join the global Internal Control team, which contributes to power Adyen’s sustainable growth. You have base-level knowledge of risk management and internal control and have the ability and eagerness to operate independently in a global environment.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;You will mainly focus on assessing and strengthening Adyen’s global financial and reporting processes and controls to meet internal and external expectations and to enable controlled growth. We work as a team across cultures and time zones, and you will support the company in building a great business, preserving the company culture and achieving its long-term goals by taking our risk management to the next level.&lt;/p&gt;\n&lt;p&gt;We don’t hide behind email, instead we pick up the phone. This is one of the values in our Adyen Formula, which is the foundation of our strong culture and an essential guiding principle for the way we work. We always ask why and are critical, we don’t just tick the box, and we always look for improvement and automation. These are some of the values from our Adyen way of being in control formula, which the Internal Control team promotes globally.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Strengthen the internal control framework and support management with internal control matters.&lt;/li&gt;\n&lt;li&gt;Evaluate Adyen’s financial and reporting processes and controls to identify opportunities for improvement.&lt;/li&gt;\n&lt;li&gt;Perform independent review and testing of controls.&lt;/li&gt;\n&lt;li&gt;Identify and evaluate control deficiencies.&lt;/li&gt;\n&lt;li&gt;Manage requests from auditors to ensure successful audit cycles (e.g. SOC1/SOC2 audits).&lt;/li&gt;\n&lt;li&gt;Create a network and be an advisor for the business.&lt;/li&gt;\n&lt;li&gt;Collaborate with your peers from the Internal Control team in managing the global internal control framework and contribute to various projects.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Who you are:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Approximately 4–7 years of relevant experience in external audit, risk management, or internal control.&lt;/li&gt;\n&lt;li&gt;Basic knowledge of internal control design, testing, and deficiency evaluation.&lt;/li&gt;\n&lt;li&gt;Strong critical thinking, problem-solving, and communication skills.&lt;/li&gt;\n&lt;li&gt;Eager to drive change in an innovative, fast-evolving financial technology environment.&lt;/li&gt;\n&lt;li&gt;Thrive in a fast-paced, unstructured environment, challenge the status quo, and take a can-do approach.&lt;/li&gt;\n&lt;li&gt;Good stakeholder management skills.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Our Diversity, Equity and Inclusion commitments&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s next?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. &lt;/span&gt;&lt;a href=&quot;https://careers.adyen.com/how-we-hire&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Learn more about our hiring process here&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;. Don’t be afraid to let us know if you need more flexibility.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;This role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 353734,
+     "name": "Internal Control",
+     "child_ids": [],
+     "parent_id": 78316
+    }
+   ],
+   "offices": [
+    {
+     "id": 5141,
+     "name": "Amsterdam",
+     "location": "Amsterdam",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8232627/ai_opt_out"
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/adyen/jobs/8352483",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 3610141,
+   "location": {
+    "name": "New York"
+   },
+   "metadata": null,
+   "id": 8352483,
+   "updated_at": "2026-11-06T03:58:22-05:00",
+   "requisition_id": "JR_5738",
+   "title": "AI Tech Risk Officer",
+   "pay_input_ranges": [],
+   "company_name": "Adyen",
+   "first_published": "2026-11-05T10:51:03-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;This is Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&lt;strong&gt;AI Tech Risk Officer&amp;nbsp;&lt;/strong&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen combines the agility of a global tech company with the stability of a licensed financial institution. As a Tech Risk Officer focused on AI technology, you will partner with cross-functional teams and regional second-line functions (such as Model risk, Compliance and the DPO office) to ensure safe, secure, and resilient implementation of autonomous AI architectures and regulatory requirements.&lt;br&gt;The Tech Risk team, part of the second line risk function ensures that risk management practices are applied across Adyen’s technological environments, teams and initiatives. This continuous task requires a close and supporting relationship with tech teams in the first line, in order to understand changes in the tech landscape but also to guide them in relation to risk mitigations.&amp;nbsp;&lt;br&gt;In this role, you will focus on the unique security and architectural risks associated with building, deploying, and monitoring autonomous AI agents, working closely with first-line engineering teams to embed risk mitigation into technical design. You will be part of building technology, challenging design and execution through constructive and positive conversations. Realize better outcomes together.&amp;nbsp;&lt;br&gt;The ideal candidate is a risk or tech professional with hands-on experience evaluating and managing risks arising from the implementation of AI solutions, software architecture for agentic systems and the underlying tech stack. You have a technical background that enables you to evaluate agentic workflows, models safety, and integration points, advancing our second-line risk framework to support safe AI innovation at scale. Both security as well as IT-resilience experience is welcome.&amp;nbsp;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you will do&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Evaluate technology threats and risks &amp;nbsp;across diverse AI developments in the industry, internal projects and assets, advising stakeholders and ensuring risk mitigation actions are implemented.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborate closely with leadership and build an internal network to ensure the domain remains represented in business activities, contributing to decision making.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Drive the second line risk oversight for AI and general Technology risks, including KRI design, risk monitoring and reporting.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborate with other Risk domains, in order to incorporate AI Tech risks into Adyen’s risk profile, ensuring those are considered when evaluating company objectives.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborate with or advise other second-line teams (typically Regulatory, Compliance and Privacy) in the implementation of AI Governance requirements in Adyen’s tech environments, as well as engage with local auditors or external partners (externally) as a trusted point of contact for the specific risk domain, globally.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Engage with various regulators to provide clarity on Adyen’s IT Resilience and excellence landscape.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;br&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You have at least 5+ years experience within a risk management function, with 2 years of demonstrated experience guiding AI risk mitigations, AI Governance or AI Cyber Security. &amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Demonstrated experience evaluating technology risks, Security best practices and associated industry and regulatory frameworks.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;You feel comfortable explaining risks associated with IT environments to engineers but also to business stakeholders.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;You have a solid understanding of commonly used AI technology stack (hardware, software, network and systems, on-prem or cloud solutions), at the level required to identify risks or weaknesses and recommend tangible actions, design metrics to enable risk monitoring and oversight.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;You are innovative, flexible with strong problem-solving capabilities and able to define effective processes, when possible scaling manual processes via automation.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Available to work from our &lt;span style=&quot;font-weight: 400;&quot;&gt;New York&lt;/span&gt;&amp;nbsp;office and travel to other offices periodically.&lt;/li&gt;\n&lt;li&gt;Fluent in English, both written and spoken. Any additional language is a plus.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h1&gt;&amp;nbsp;&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Compensation&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The base salary range for this role is $145,000- $260,000. To learn more about our compensation philosophy, please click &lt;a href=&quot;https://docs.google.com/document/d/11U2tgFev7p271JMQWMApZjtpJ3pGHNES7EvscXnsH3k/edit?tab=t.0&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Diversity, Equity, and Inclusion at Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We actively seek different perspectives to sharpen our ideas. Our unique culture is a product of our diverse backgrounds and experiences. No matter who you are or where you’re from, you’re welcome to be your true self at Adyen.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;If you need accommodations or support during the recruitment process to perform at your best, you’ll have the opportunity to let our team know in your application. We encourage people from all backgrounds and abilities to apply.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s next?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. &lt;/span&gt;&lt;a href=&quot;https://careers.adyen.com/how-we-hire&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Learn more about our hiring process here&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;. Don’t be afraid to let us know if you need more flexibility.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen is an equal opportunity employer. We do not discriminate based on race, color, ethnicity, ancestry, national origin, religion, sex, gender, gender identity, gender expression, sexual orientation, age, disability, veteran status, genetic information, marital status or any legally protected status.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;All your information will be kept confidential according to EEO guidelines.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;San Francisco&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;This role is based out of our New York office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 33157,
+     "name": "Enterprise Risk",
+     "child_ids": [],
+     "parent_id": 78316
+    }
+   ],
+   "offices": [
+    {
+     "id": 5146,
+     "name": "New York",
+     "location": "New York",
+     "child_ids": [],
+     "parent_id": 82304
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/adyen/jobs/7340032",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3275254,
+   "location": {
+    "name": "Berlin"
+   },
+   "metadata": null,
+   "id": 7340032,
+   "updated_at": "2026-09-21T04:59:40-04:00",
+   "requisition_id": "Evergreen 37",
+   "title": "Account Manager",
+   "pay_input_ranges": [],
+   "company_name": "Adyen",
+   "first_published": "2025-12-05T03:57:35-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;This is Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Why you should join the Adyen Account Management team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Adyen, the Account Management team is critical to the growth and success of our business, as well as expanding the Adyen brand across the globe. Being part of our Account Management team, you’ll manage relationships with innovative international merchants, covering multiple industries and channels. You’ll have the opportunity to work on cross-functional initiatives and projects in a fast-paced, highly entrepreneurial environment with a great deal of autonomy. You’ll become an expert in the global payments landscape and level up your skills through our AM Academy.&lt;/p&gt;\n&lt;p&gt;We are looking for a proactive and adaptable Account Manager to join our team in Berlin. The ideal candidate is a strategic thinker with a hands-on mentality; someone who is eager to help the world’s biggest brands grow while changing an industry. You are excited to work with a global, multicultural team in a collaborative manner and help your team succeed. Your focus will be on delivering an outstanding customer experience to our mid-sized, fast-growth merchants, finding new opportunities, and driving mutual success for Adyen and our customers.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Account Manager&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Our Account Managers are encouraged to challenge each other and sharpen ideas as a team, because winning is more important than ego. In this role, you’ll get excited by working on a wide portfolio of mid-sized, fast-growth merchants across a variety of verticals. Through a pooled Account Management approach, you’ll work alongside a group of talented and driven Account Managers. Together, you’ll focus on efficiency and proactivity whilst developing customer relationships and driving commercial growth for your accounts.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You’ll Do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Collaboration: As an Account Manager, you will work closely with other Account Managers; collaborating on many different accounts across a wide range of industries.&lt;/li&gt;\n&lt;li&gt;Relationship management: Responsible for ramping and growing customers with a focus on commercial growth, customer satisfaction, and reducing churn.&lt;/li&gt;\n&lt;li&gt;Commercial acumen: Drive commercial discussions for joint accounts, while striving to meet strategic and financial targets.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Project management: Prioritize and manage short and long term projects with varying timelines across multiple accounts, leveraging internal support teams where relevant.&lt;/li&gt;\n&lt;li&gt;Technical Affinity: Analytical and data-driven thinker who feels comfortable with spreadsheet analysis and technical discussions about the nuances of payments.&lt;/li&gt;\n&lt;li&gt;Feedback: Serve as a feedback loop for your customers internally.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Who You Are:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Enjoy engaging others and developing strong working relationships internally and externally with customers.&lt;/li&gt;\n&lt;li&gt;You&#39;re a natural-born networker and self-starter, and your communication skills make it easy for you to organize and lead customer meetings in person, over the phone, or online.&lt;/li&gt;\n&lt;li&gt;Passionate about working on a wide portfolio of accounts and having the opportunity to learn about many aspects of the payments industry&lt;/li&gt;\n&lt;li&gt;Eager to challenge yourself to identify commercial opportunities and drive commercial discussions with customers&lt;/li&gt;\n&lt;li&gt;Strong time management skills and constantly looking for ways to work efficiently&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Additional Requirements:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You have 1-3 years of full-time work experience in a client-facing, commercial role, like account management, consulting, or in the payments industry from a merchant side (bonus if in complex enterprise software, technical infrastructure or financial services)&lt;/li&gt;\n&lt;li&gt;This role is based in our Berlin office. We have a hybrid workplace and value in-person collaboration; we do not offer remote-only roles.&lt;/li&gt;\n&lt;li style=&quot;font-weight: bold;&quot;&gt;&lt;strong&gt;You have full professional written and verbal proficiency in German and English (other languages are a plus).&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Some domestic and international travel is required.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Our Diversity, Equity and Inclusion commitments&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s next?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. &lt;/span&gt;&lt;a href=&quot;https://careers.adyen.com/how-we-hire&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Learn more about our hiring process here&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;. Don’t be afraid to let us know if you need more flexibility.&lt;/span&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 8348,
+     "name": "Account Management",
+     "child_ids": [],
+     "parent_id": 78317
+    }
+   ],
+   "offices": [
+    {
+     "id": 5144,
+     "name": "Berlin",
+     "location": "Berlin",
+     "child_ids": [],
+     "parent_id": 82303
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/adyen/jobs/7342856",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 3276347,
+   "location": {
+    "name": "Berlin"
+   },
+   "metadata": null,
+   "id": 7342856,
+   "updated_at": "2026-10-23T03:22:20-04:00",
+   "requisition_id": "Evergreen 40",
+   "title": "Enterprise Account Manager",
+   "pay_input_ranges": [],
+   "company_name": "Adyen",
+   "first_published": "2025-12-08T04:47:14-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;This is Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Why you should join the Adyen Account Management team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Adyen, the Account Management team is critical to the growth and success of our business, as well as expanding the Adyen brand across the globe. Being part of our Account Management team, you’ll manage relationships with innovative international merchants, covering multiple industries and channels. You’ll have the opportunity to work on cross-functional initiatives and projects in a fast-paced, highly entrepreneurial environment with high autonomy. You’ll become an expert in the global payments landscape and level up your skills through our AM Academy.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are looking for a proactive and adaptable Account Manager to join our team. The ideal candidate is a strategic thinker with a hands-on mentality; someone who is eager to help the world’s biggest brands grow while changing an industry. You are excited to work with a global, multicultural team in a collaborative manner and help your team succeed. Your focus will be on delivering an outstanding customer experience, finding new opportunities, and driving mutual success for Adyen and our customers.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Enterprise Account Manager&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As an Account Manager, you will be responsible for developing strong relationships by earning trust with our customers, and providing impactful payments insights to help them grow. Our Account Managers are empowered to own the customer relationship and provide best-in-class service to our customers. In this role, you’ll contribute to our ongoing momentum by understanding the unique customer need and identifying commercial opportunities, including expansion opportunities and the addition of value adding products. Self-motivated and resourceful, you’ll bring a strategic mindset and commercial approach to the role.&lt;/p&gt;\n&lt;p&gt;Sounds exciting? Keep reading!&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You’ll Do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Relationship management: Build strong customer relationships and navigate their organizations to align the right external and internal stakeholders. Develop a global network of people within Adyen and work collaboratively across cultures and time zones&lt;/li&gt;\n&lt;li&gt;Commercial acumen: Drive commercial discussions with customers, while meeting strategic and financial targets for assigned accounts&lt;/li&gt;\n&lt;li&gt;Strategic consultation: Act as the human dimension of Adyen’s product, delivering expertise, education, and payment guidance to customers. Position Adyen as a trusted partner and use data to tell compelling stories&lt;/li&gt;\n&lt;li&gt;Project management: Prioritize and execute on short and long term projects with varying timelines across multiple accounts&lt;/li&gt;\n&lt;li&gt;Feedback: Be the voice and champion for your customer internally and serve as a feedback loop&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Who You Are&lt;/strong&gt;:&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;3-6 years of experience in an account management / product management role or complex enterprise software, technical infrastructure or financial services (specifically payments) role&lt;/li&gt;\n&lt;li&gt;Enjoy engaging others and developing strong working relationships at all levels of management&lt;/li&gt;\n&lt;li&gt;Passionate about leading strategic payments conversations, presenting business reviews, and coordinating high level technical discussions&lt;/li&gt;\n&lt;li&gt;Skilled in leveraging your business acumen and analytical abilities to strategically assess and help reach client goals&lt;/li&gt;\n&lt;li&gt;Comfortable synthesizing complex data sets and using data to tell a story&lt;/li&gt;\n&lt;li style=&quot;font-weight: bold;&quot;&gt;&lt;strong&gt;You have professional written and verbal proficiency in German and English&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Excited to prioritize and manage multiple projects across different departments, while motivating and collaborating with others to achieve results&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Additional points:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;We have a hybrid workplace and value in-person collaboration; we do not offer remote-only roles.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Domestic and international travel required&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Our Diversity, Equity and Inclusion commitments&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s next?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. &lt;/span&gt;&lt;a href=&quot;https://careers.adyen.com/how-we-hire&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Learn more about our hiring process here&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;. Don’t be afraid to let us know if you need more flexibility.&lt;/span&gt;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 8348,
+     "name": "Account Management",
+     "child_ids": [],
+     "parent_id": 78317
+    }
+   ],
+   "offices": [
+    {
+     "id": 5144,
+     "name": "Berlin",
+     "location": "Berlin",
+     "child_ids": [],
+     "parent_id": 82303
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/adyen/jobs/8376508",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 3616700,
+   "location": {
+    "name": "Milan"
+   },
+   "metadata": null,
+   "id": 8376508,
+   "updated_at": "2026-11-11T05:23:57-05:00",
+   "requisition_id": "JR_5817",
+   "title": "Partnership Manager Milan",
+   "pay_input_ranges": [
+    {
+     "min_cents": 7830000,
+     "max_cents": 12255000,
+     "currency_type": "EUR",
+     "title": "Total Salary Range",
+     "blurb": "<p><strong data-path-to-node=\"4,0\" data-index-in-node=\"0\">Our Commitment to Pay Equity:</strong><span class=\"Apple-converted-space\">&nbsp;</span>At<span class=\"Apple-converted-space\">&nbsp;Adyen</span>, we believe in fair and transparent compensation.&nbsp;We provide a competitive total rewards package designed to support our employees' growth and well-being. The starting salary for this position is<span class=\"Apple-converted-space\">&nbsp;listed below</span>.</p>"
+    }
+   ],
+   "company_name": "Adyen",
+   "first_published": "2026-11-11T05:23:57-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;This is Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;You are the go-to market expert for driving local margin growth by leveraging our global partner ecosystem and connecting internal teams. We are looking for a born networker, driven and energetic who loves connecting with people and building strong relationships. Has high energy, a stand-out individual, a go-getter with a can-do attitude who&#39;s not afraid to take charge and make things happen.&lt;/p&gt;\n&lt;p&gt;You will help drive our guiding principles; supporting your Country’s goals and ambitions through the value of partnerships, orchestrating internal partnership resources to serve our business stakeholders and be the eyes and ears of the local markets, supporting a selection of key local strategic partners.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Be the eyes and ears of the market: You drive deeper, proactive relationships with a selection of local strategic partners.&lt;/li&gt;\n&lt;li&gt;Initiate and develop commercial relationships: You build ties with a variety of partners, including top local market leaders, supporting SI ecosystem networks, and key pillar enablers.&lt;/li&gt;\n&lt;li&gt;Orchestrate the wider partnership team: You coordinate the team and its resources to drive maximum local impact.&lt;/li&gt;\n&lt;li&gt;Drive partner recommendations and referrals: You turn these into new business wins.&lt;/li&gt;\n&lt;li&gt;Build powerful internal relationships: You work closely with Adyen’s sales, marketing, BDR, and account management teams to drive collective success.&lt;/li&gt;\n&lt;li&gt;Represent Adyen at partner events: You attend events to promote Adyen’s solutions, knowing that some of the partnership magic happens outside of typical working hours.&lt;/li&gt;\n&lt;li&gt;Enable partners and get them excited: You understand our joint value proposition with partners and get them as excited about the partnership as we are. You are our chosen nominee.&lt;/li&gt;\n&lt;li&gt;Partner with Marketing on go-to-market activities: You work closely with Marketing to build best-in-class GTM activities, applying a commercial mindset to deliver strong ROI.&lt;/li&gt;\n&lt;li&gt;Be an ambassador for the new Partner Program: You highlight its benefits to everyone and make sure partners take full advantage of the rewards.&lt;/li&gt;\n&lt;li&gt;Shape the strategy of Country Enablement: You help define its evolution, adapting to the growing commercial audience, supporting new and emerging verticals and the changing partnership landscape, and underpinning Adyen’s Global Partnership Strategy.&lt;/li&gt;\n&lt;li&gt;Thrive in a collaborative team environment: You’re part of an inspiring team with an open communication and feedback culture that we know drives success.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Proven experience in a fast-paced environment: You’ve worked in Big Tech, Fintech, or a comparably fast-moving setting, having the ability to operate in an agile way of working.&lt;/li&gt;\n&lt;li&gt;A natural networker and team connector: You build bridges between teams, you’re not afraid to get your hands dirty and get involved in the field, and you have a genuine interest in building deeper, lasting relationships with focus on making impact.&lt;/li&gt;\n&lt;li&gt;In-depth local market knowledge and an innovative mindset: You know the local market inside out and can devise new ways of working to achieve country goals and ambitions.&lt;/li&gt;\n&lt;li&gt;A team player who puts winning before ego: You love working as part of a team, and the collective result matters more to you than personal credit.&lt;/li&gt;\n&lt;li&gt;A proven commercial edge: You have a track record of delivering results and building long-term relationships, backed by at least 5 years of working experience in a commercial role.&lt;/li&gt;\n&lt;li&gt;A storyteller with excellent presentation skills: You can deliver propositions that your audience wants to retell.&lt;/li&gt;\n&lt;li&gt;Strategic thinker and strong executor: You balance strategic thinking with world-class execution (our brilliant basics).&lt;/li&gt;\n&lt;li&gt;Driven by ownership and measurable impact: You’re excited by being responsible for commercial goals and creating a measurable impact for the business.&lt;/li&gt;\n&lt;li&gt;Global team experience and language skills: You have experience working as part of a global team, with f&lt;strong&gt;ull professional proficiency (written and verbal) in English and Italian&lt;/strong&gt;.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Diversity, Equity, and Inclusion at Adyen&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We actively seek different perspectives to sharpen our ideas. Our unique culture is a product of our diverse backgrounds and experiences. No matter who you are or where you’re from, you’re welcome to be your true self at Adyen.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;If you need accommodations or support during the recruitment process to perform at your best, you’ll have the opportunity to let our team know in your application. We encourage people from all backgrounds and abilities to apply.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s next?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. &lt;/span&gt;&lt;a href=&quot;https://careers.adyen.com/how-we-hire&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Learn more about our hiring process here&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;. Don’t be afraid to let us know if you need more flexibility.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;This role is based out of our Milan office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.&lt;/span&gt;&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong data-path-to-node=&quot;4,0&quot; data-index-in-node=&quot;0&quot;&gt;Our Commitment to Pay Equity:&lt;/strong&gt;&lt;span class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;&lt;/span&gt;At&lt;span class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;Adyen&lt;/span&gt;, we believe in fair and transparent compensation.&amp;nbsp;We provide a competitive total rewards package designed to support our employees&#39; growth and well-being. The starting salary for this position is&lt;span class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;listed below&lt;/span&gt;.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Total Salary Range&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;€78.300&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;€122.550 EUR&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;",
+   "departments": [
+    {
+     "id": 8358,
+     "name": "Partnerships",
+     "child_ids": [],
+     "parent_id": 78317
+    }
+   ],
+   "offices": [
+    {
+     "id": 23318,
+     "name": "Milan",
+     "location": "Milan",
+     "child_ids": [],
+     "parent_id": 82303
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8376508/ai_opt_out"
+  }
+ ],
+ "meta": {
+  "total": 8
+ }
+}

@@ -79,6 +79,74 @@ def refresh_sponsor_registers(settings: Settings, client: PoliteClient, *,
     return all(r.status != "failed" for r in results)
 
 
+def _evidence_label(note: str) -> str:
+    """The stored discovery note, cut down to a few words for the terminal."""
+    if note.startswith("token on careers site") or note.startswith("link on careers site"):
+        return "careers site"
+    if note.startswith("probed slug"):
+        extras = [label for needle, label in (("link to", "links home"), ("job ids", "job ids"))
+                  if needle in note]
+        return "name probe" + (f" + {', '.join(extras)}" if extras else "")
+    if "no public API" in note:
+        return "careers site, no API"
+    if "answered 403" in note:
+        return "careers page refused (403)"
+    if note.startswith("unverified"):
+        return "unverified guess"
+    return "no fingerprint found"
+
+
+def discover_ats_tokens(settings: Settings, client: PoliteClient, *,
+                        rediscover: bool = False) -> None:
+    """Find each seed company's ATS and board token and store it on the Company row."""
+    from .discovery import discover
+
+    with session_scope(settings) as session:
+        companies = session.exec(
+            select(Company).where(Company.is_seed == True).order_by(Company.name)  # noqa: E712
+        ).all()
+        todo = [c for c in companies if rediscover or c.discovered_at is None]
+    if not todo:
+        console.print(f"ATS tokens: all {len(companies)} seed companies already discovered "
+                      "(use --rediscover to run again)")
+    for company in todo:
+        with console.status(f"Discovering {company.name} ..."):
+            result = discover(client, company.name, company.alias_list(), company.careers_url)
+        with session_scope(settings) as session:
+            row = session.get(Company, company.id)
+            row.ats = result.ats
+            row.ats_token = result.token
+            row.ats_extra = dumps({
+                "boards": [b.as_dict() for b in result.boards],
+                "other": [{"ats": e.ats, "token": e.token, "extra": e.extra, "where": e.where}
+                          for e in result.other],
+            })
+            row.discovery_note = result.note
+            row.discovered_at = utcnow()
+            session.add(row)
+
+    with session_scope(settings) as session:
+        companies = session.exec(
+            select(Company).where(Company.is_seed == True).order_by(Company.name)  # noqa: E712
+        ).all()
+    console.print("[bold]ATS discovery[/bold]")
+    api_backed = 0
+    for c in companies:
+        boards = [b for b in c.extra().get("boards", []) if b.get("verified")]
+        api_backed += bool(boards)
+        colour = "green" if boards else ("yellow" if c.ats else "red")
+        token = c.ats_token or "-"
+        if len(boards) > 1:
+            token += f" +{len(boards) - 1}"
+        jobs = str(sum(b.get("jobs") or 0 for b in boards)) if boards else "-"
+        # Plain fixed-width lines: a Rich table squeezes its columns in an 80-column shell.
+        console.print(f"  {c.name[:15]:15s} [{colour}]{(c.ats or 'not found')[:10]:10s}[/{colour}] "
+                      f"{token[:21]:21s} {jobs:>4s}  {_evidence_label(c.discovery_note or '')}",
+                      highlight=False, soft_wrap=True)
+    console.print(f"{api_backed} of {len(companies)} seed companies have a verified public "
+                  "board; the rest are left to the careers_sitemap source.")
+
+
 # --------------------------------------------------------------- commands ---
 
 
@@ -86,6 +154,8 @@ def refresh_sponsor_registers(settings: Settings, client: PoliteClient, *,
 def init(
     refresh: bool = typer.Option(False, "--refresh",
                                  help="Download the registers again even if under a week old."),
+    rediscover: bool = typer.Option(False, "--rediscover",
+                                    help="Run ATS discovery again for every seed company."),
 ) -> None:
     """Create the database, download the sponsor registers and discover ATS tokens."""
     settings = get_settings()
@@ -103,6 +173,7 @@ def init(
 
     with PoliteClient(settings) as client:
         refresh_sponsor_registers(settings, client, force=refresh)
+        discover_ats_tokens(settings, client, rediscover=rediscover)
 
 
 if __name__ == "__main__":
