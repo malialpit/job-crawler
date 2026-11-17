@@ -1,0 +1,136 @@
+{
+ "numberRecords": 3,
+ "jvs": [
+  {
+   "title": "Data Engineer (all genders) (Data Engineer)",
+   "description": "Für unseren Standort in Raubling/Oberbayern (bei Rosenheim) suchen wir zur Erweiterung des Teams ab sofort in Vollzeit eine/n:Data Engineer (all genders)Ihre Aufgaben:- Entwicklung, Betrieb und Weiterentwicklung von skalierbaren Datenpipelines (ETL/ELT) für strukturierte und unstrukturierte Daten- Integration von Daten aus ERP-, CRM-, Produktions-, IoT-, Sensor- und Fachsystemen in die zentrale Datenplattform- Aufbau, Pflege und Optimierung von Data Warehouse-, Data Lake- oder Lakehouse-Architekturen- Sicherstellung von Datenqualität, Konsistenz, Verfügbarkeit und Aktualität entlang der gesamten Datenverarbeitungskette- Technische Bereitstellung von Daten für Analytics-, BI- und KI-Anwendungen- Monitoring, Fehleranalyse und Performance-Optimierung der Datenverarbeitung unter Berücksichtigung von Stabilität und Kosten- Einhaltung und Umsetzung von Security-, Datenschutz- und Governance-Vorgaben in der Datenintegration- Enge Zusammenarbeit mit Data Architects, Data Scientists, IT und Fachbereichen zur kontinuierlichen Weiterentwicklung der DatenplattformIhr Profil:- Sehr gute Kenntnisse in Datenbanken (SQL, NoSQL) sowie im Umgang mit großen Datenmengen- Erfahrung in der Entwicklung und dem Betrieb von ETL/ELT-Prozessen und Datenpipelines- Praxis mit Cloud-Plattformen (z. B. Azure, GCP) und modernen Datenplattform-Services- Verständnis von Data Warehouse-, Data Lake- und Lakehouse-Konzepten- Programmierkenntnisse in Python, SQL sowie idealerweise Frameworks wie Spark- Grundverständnis von Data Governance, Datenschutz und sicheren Datenarchitekturen- Analytische, strukturierte Arbeitsweise sowie Fähigkeit zur technischen Dokumentation- Teamfähigkeit, Kommunikationsstärke und lösungsorientiertes Denken in interdisziplinären Umfeldern- Sehr gute Deutsch- und Englischkenntnisse in Wort und SchriftWir bieten:- Individuelle Entwicklungsmöglichkeiten und Karrierechancen- Moderne, ergonomische Arbeitsplätze mit Ruheräumen und Mitarbeiterduschen- Flexibles Arbeitszeitmodell für eine gesunde Work-Life-Balance- Kostenloses Pausenobst, Kaffee, Tee sowie Mittagessen in unserer Salatbar mit Blick in die Berge- Teamzusammenhalt bis hin zu gemeinsamen sportlichen ErlebnissenInteressiert?Wenn Sie diese Position anspricht, freuen wir uns auf Ihre aussagekräftigen Bewerbungsunterlagen mit Ihrer Gehaltsvorstellung und Angabe des frühesten Eintrittstermins.",
+   "id": "MTAwMDEtMTAwMzgwNjg2Ny1TIDE",
+   "creationDate": 1791321853294,
+   "lastModificationDate": 1794869198749,
+   "numberOfPosts": 1,
+   "locationMap": {
+    "DE": [
+     "DE21K"
+    ]
+   },
+   "euresFlag": false,
+   "jobCategoriesCodes": [
+    "http://data.europa.eu/esco/occupation/1562c7a3-c7d9-419d-b9b6-db26610bcf84",
+    "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2"
+   ],
+   "positionScheduleCodes": [
+    "fulltime"
+   ],
+   "positionOfferingCode": "directhire",
+   "employer": {
+    "name": "BORA Lüftungstechnik GmbH",
+    "legalID": null,
+    "organisationSizeCode": null,
+    "organisationOwnershipTypeCode": null,
+    "website": "http://www.bora.com",
+    "sectorCodes": [],
+    "description": null
+   },
+   "availableLanguages": [
+    "de"
+   ],
+   "score": null,
+   "translationType": "FIRST_LANGUAGE",
+   "translations": {
+    "de": {
+     "title": "Data Engineer (all genders) (Data Engineer)",
+     "description": "Für unseren Standort in Raubling/Oberbayern (bei Rosenheim) suchen wir zur Erweiterung des Teams ab sofort in Vollzeit eine/n:Data Engineer (all genders)Ihre Aufgaben:- Entwicklung, Betrieb und Weiterentwicklung von skalierbaren Datenpipelines (ETL/ELT) für strukturierte und unstrukturierte Daten- Integration von Daten aus ERP-, CRM-, Produktions-, IoT-, Sensor- und Fachsystemen in die zentrale Datenplattform- Aufbau, Pflege und Optimierung von Data Warehouse-, Data Lake- oder Lakehouse-Architekturen- Sicherstellung von Datenqualität, Konsistenz, Verfügbarkeit und Aktualität entlang der gesamten Datenverarbeitungskette- Technische Bereitstellung von Daten für Analytics-, BI- und KI-Anwendungen- Monitoring, Fehleranalyse und Performance-Optimierung der Datenverarbeitung unter Berücksichtigung von Stabilität und Kosten- Einhaltung und Umsetzung von Security-, Datenschutz- und Governance-Vorgaben in der Datenintegration- Enge Zusammenarbeit mit Data Architects, Data Scientists, IT und Fachbereichen zur kontinuierlichen Weiterentwicklung der DatenplattformIhr Profil:- Sehr gute Kenntnisse in Datenbanken (SQL, NoSQL) sowie im Umgang mit großen Datenmengen- Erfahrung in der Entwicklung und dem Betrieb von ETL/ELT-Prozessen und Datenpipelines- Praxis mit Cloud-Plattformen (z. B. Azure, GCP) und modernen Datenplattform-Services- Verständnis von Data Warehouse-, Data Lake- und Lakehouse-Konzepten- Programmierkenntnisse in Python, SQL sowie idealerweise Frameworks wie Spark- Grundverständnis von Data Governance, Datenschutz und sicheren Datenarchitekturen- Analytische, strukturierte Arbeitsweise sowie Fähigkeit zur technischen Dokumentation- Teamfähigkeit, Kommunikationsstärke und lösungsorientiertes Denken in interdisziplinären Umfeldern- Sehr gute Deutsch- und Englischkenntnisse in Wort und SchriftWir bieten:- Individuelle Entwicklungsmöglichkeiten und Karrierechancen- Moderne, ergonomische Arbeitsplätze mit Ruheräumen und Mitarbeiterduschen- Flexibles Arbeitszeitmodell für eine gesunde Work-Life-Balance- Kostenloses Pausenobst, Kaffee, Tee sowie Mittagessen in unserer Salatbar mit Blick in die Berge- Teamzusammenhalt bis hin zu gemeinsamen sportlichen ErlebnissenInteressiert?Wenn Sie diese Position anspricht, freuen wir uns auf Ihre aussagekräftigen Bewerbungsunterlagen mit Ihrer Gehaltsvorstellung und Angabe des frühesten Eintrittstermins."
+    }
+   }
+  },
+  {
+   "title": "Senior Data Engineer* / Machine Learning Engineer* (Data Engineer)",
+   "description": "Was du bei uns bewegen kannstGemeinsam mit deinem agilen, cross-funktionalen Projektteam hilfst du unseren Kunden aus unterschiedlichen Branchen, ihre Daten nutzbar zu machen.Dein Job beginnt nicht erst mit der Entwicklung von Datenprojekten: Du stimmst dich eng mit unseren Kunden ab und berätst sie in Bezug auf die technische Machbarkeit und die konkrete Umsetzung ihrer digitalen Innovationen.Als Senior Data Engineer* / Machine Learning Engineer* gestaltest du das Fundament für spätere Analysen sowie data-driven Services und entwickelst skalierbare, robuste und wartbare Architekturen.Du konzipierst und implementierst Datenplattformen, Datenverarbeitungsprozesse und Daten-Services als hochskalierbare, verteilte Systeme in der Cloud, on premise oder hybrid.Du bist Expert:in für die Ende-zu-Ende-Integration von Daten- / ETL-Pipelines und das Deployment von Machine-Learning-Modellen bis hin zur Bereitstellung der Ergebnisse innerhalb bestehender IT-Systeme.Als Architect oder Technical Lead bist du verantwortlich für die Auswahl und Implementierung geeigneter Technologien, die Sicherstellung der Datenintegrität und -sicherheit, sowie für die effektive Zusammenarbeit mit anderen Teams und Stakeholdern, um die Kundenziele durch datenbasierte Lösungen zu erreichen.In unseren Projekten verwenden wir häufig folgende Technologien:Python, SQL, JavaRelationale und NoSQL-DatenbankenFlask oder FastAPIDatabricks, Spark, Kafka, Airflow, dbt, BigQuery oder SnowflakeAWS, GCP, AzureDocker, KubernetesIntern wie extern kannst du dich bei uns auf vielfältige Art einbringen: Deinen anfangs gewählten Schwerpunkt kannst du jederzeit verlagern. Als Senior hast du außerdem die Möglichkeit, jüngere Kolleg:innen als Mentor:in oder Coach zu unterstützen.Ergänzende Informationen:Anforderungen an den Bewerber: Expertenkenntnisse: Datenarchitektur, ETL-Prozess, Programmiersprache Python, Machine Learning",
+   "id": "MTY3NTItcjUzMzMtUyAx",
+   "creationDate": 1768602564253,
+   "lastModificationDate": 1793657949152,
+   "numberOfPosts": 1,
+   "locationMap": {
+    "DE": [
+     "DE600",
+     "DE122",
+     "DE2",
+     "DEA",
+     "DE300",
+     "DE1"
+    ]
+   },
+   "euresFlag": false,
+   "jobCategoriesCodes": [
+    "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2",
+    "http://data.europa.eu/esco/occupation/1562c7a3-c7d9-419d-b9b6-db26610bcf84"
+   ],
+   "positionScheduleCodes": [
+    "fulltime"
+   ],
+   "positionOfferingCode": null,
+   "employer": {
+    "name": "inovex GmbH",
+    "legalID": null,
+    "organisationSizeCode": null,
+    "organisationOwnershipTypeCode": null,
+    "website": "http://www.inovex.de",
+    "sectorCodes": [],
+    "description": null
+   },
+   "availableLanguages": [
+    "de"
+   ],
+   "score": null,
+   "translationType": "FIRST_LANGUAGE",
+   "translations": {
+    "de": {
+     "title": "Senior Data Engineer* / Machine Learning Engineer* (Data Engineer)",
+     "description": "Was du bei uns bewegen kannstGemeinsam mit deinem agilen, cross-funktionalen Projektteam hilfst du unseren Kunden aus unterschiedlichen Branchen, ihre Daten nutzbar zu machen.Dein Job beginnt nicht erst mit der Entwicklung von Datenprojekten: Du stimmst dich eng mit unseren Kunden ab und berätst sie in Bezug auf die technische Machbarkeit und die konkrete Umsetzung ihrer digitalen Innovationen.Als Senior Data Engineer* / Machine Learning Engineer* gestaltest du das Fundament für spätere Analysen sowie data-driven Services und entwickelst skalierbare, robuste und wartbare Architekturen.Du konzipierst und implementierst Datenplattformen, Datenverarbeitungsprozesse und Daten-Services als hochskalierbare, verteilte Systeme in der Cloud, on premise oder hybrid.Du bist Expert:in für die Ende-zu-Ende-Integration von Daten- / ETL-Pipelines und das Deployment von Machine-Learning-Modellen bis hin zur Bereitstellung der Ergebnisse innerhalb bestehender IT-Systeme.Als Architect oder Technical Lead bist du verantwortlich für die Auswahl und Implementierung geeigneter Technologien, die Sicherstellung der Datenintegrität und -sicherheit, sowie für die effektive Zusammenarbeit mit anderen Teams und Stakeholdern, um die Kundenziele durch datenbasierte Lösungen zu erreichen.In unseren Projekten verwenden wir häufig folgende Technologien:Python, SQL, JavaRelationale und NoSQL-DatenbankenFlask oder FastAPIDatabricks, Spark, Kafka, Airflow, dbt, BigQuery oder SnowflakeAWS, GCP, AzureDocker, KubernetesIntern wie extern kannst du dich bei uns auf vielfältige Art einbringen: Deinen anfangs gewählten Schwerpunkt kannst du jederzeit verlagern. Als Senior hast du außerdem die Möglichkeit, jüngere Kolleg:innen als Mentor:in oder Coach zu unterstützen.Ergänzende Informationen:Anforderungen an den Bewerber: Expertenkenntnisse: Datenarchitektur, ETL-Prozess, Programmiersprache Python, Machine Learning"
+    }
+   }
+  },
+  {
+   "title": "Elektrotechnisch Engineer",
+   "description": "Jij weet waar de storing vandaan komt. Bij T-Pion mag je ook voorkomen dat hij terugkomt. Als Elektrotechnisch Engineer los je problemen op waar anderen niet uitkomen. Je analyseert, schakelt snel en weet precies wat er in het systeem speelt. Bij T-Pion stopt je opdracht niet bij de fix. Doordenken, verbeteren en optimaliseren is hier gewoon onderdeel van je werk.T-Pion is sinds 2004 een technisch detacheringsbureau gespecialiseerd in machinebouw, industrie en engineering. Onze T-Pioniers zijn bij ons in dienst, niet bij de opdrachtgever. Dat betekent: een vast aanspreekpunt, begeleiding en een vangnet als een project afloopt.Wij kiezen voor jou en wij vragen jou hetzelfde. Als T-Pionier ben je geen ingehuurde kracht, je bent onderdeel van ons team. Met alles wat daarbij hoort: betrokkenheid, verantwoordelijkheid en trots op wat je doet.",
+   "id": "NTQxYWQxNDUtZTRmYi03OTBhLWUwNjMtNjg5M2IyMGEyYTRmIDQy",
+   "creationDate": 1781313309951,
+   "lastModificationDate": 1794885323060,
+   "numberOfPosts": 1,
+   "locationMap": {
+    "NL": [
+     "NL213"
+    ]
+   },
+   "euresFlag": false,
+   "jobCategoriesCodes": [
+    "http://data.europa.eu/esco/occupation/77abfaec-a250-4765-95fa-6091e8da1bba",
+    "http://data.europa.eu/esco/occupation/86ca306c-ab99-420a-9e2a-aa73c5c4de22"
+   ],
+   "positionScheduleCodes": [
+    "fulltime"
+   ],
+   "positionOfferingCode": "temporarytohire",
+   "employer": {
+    "name": "T-pion",
+    "legalID": null,
+    "organisationSizeCode": null,
+    "organisationOwnershipTypeCode": null,
+    "website": null,
+    "sectorCodes": [],
+    "description": null
+   },
+   "availableLanguages": [
+    "nl"
+   ],
+   "score": null,
+   "translationType": "FIRST_LANGUAGE",
+   "translations": {
+    "nl": {
+     "title": "Elektrotechnisch Engineer",
+     "description": "Jij weet waar de storing vandaan komt. Bij T-Pion mag je ook voorkomen dat hij terugkomt. Als Elektrotechnisch Engineer los je problemen op waar anderen niet uitkomen. Je analyseert, schakelt snel en weet precies wat er in het systeem speelt. Bij T-Pion stopt je opdracht niet bij de fix. Doordenken, verbeteren en optimaliseren is hier gewoon onderdeel van je werk.T-Pion is sinds 2004 een technisch detacheringsbureau gespecialiseerd in machinebouw, industrie en engineering. Onze T-Pioniers zijn bij ons in dienst, niet bij de opdrachtgever. Dat betekent: een vast aanspreekpunt, begeleiding en een vangnet als een project afloopt.Wij kiezen voor jou en wij vragen jou hetzelfde. Als T-Pionier ben je geen ingehuurde kracht, je bent onderdeel van ons team. Met alles wat daarbij hoort: betrokkenheid, verantwoordelijkheid en trots op wat je doet."
+    }
+   }
+  }
+ ]
+}

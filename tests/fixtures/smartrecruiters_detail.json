@@ -1,0 +1,27 @@
+{
+ "_comment": "Hand-written in the shape of api.smartrecruiters.com/v1/companies/{token}/postings/{id}",
+ "id": "744000012345678",
+ "name": "Machine Learning Engineer",
+ "postingUrl": "https://jobs.smartrecruiters.com/AcmeGroup/744000012345678-machine-learning-engineer",
+ "applyUrl": "https://jobs.smartrecruiters.com/AcmeGroup/744000012345678-machine-learning-engineer?oga=true",
+ "jobAd": {
+  "sections": {
+   "companyDescription": {
+    "title": "Company Description",
+    "text": "<p>Acme builds logistics software.</p>"
+   },
+   "jobDescription": {
+    "title": "Job Description",
+    "text": "<ul><li>Train models in Python</li><li>Ship LLM features</li></ul>"
+   },
+   "qualifications": {
+    "title": "Qualifications",
+    "text": "<p>3+ years with PyTorch.</p>"
+   },
+   "additionalInformation": {
+    "title": "Additional Information",
+    "text": "<p>Visa sponsorship and relocation provided.</p>"
+   }
+  }
+ }
+}

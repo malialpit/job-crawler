@@ -22,8 +22,19 @@ def squash(text: str | None) -> str:
     return _BLANK_LINES.sub("\n\n", "\n".join(lines)).strip()
 
 
+_TAG = re.compile(r"</?[a-zA-Z][a-zA-Z0-9]*(?:\s[^<>]*)?/?>")
+
+
 def html_to_text(markup: str | None) -> str:
     """Readable plain text from an HTML fragment (which may be entity-escaped twice)."""
+    text = _html_to_text_once(markup)
+    # Some sites escape HTML inside HTML: the first pass leaves literal tags behind.
+    if len(_TAG.findall(text)) >= 2:
+        text = _html_to_text_once(text)
+    return text
+
+
+def _html_to_text_once(markup: str | None) -> str:
     if not markup:
         return ""
     text = markup

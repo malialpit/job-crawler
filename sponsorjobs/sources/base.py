@@ -70,6 +70,11 @@ class FetchContext:
     complete: set[tuple[str, int]] = field(default_factory=set)
     # Postings seen per source before any relevance filter, for the run report.
     raw_counts: dict[str, int] = field(default_factory=dict)
+    # Paged and crawled sources skip pages they already hold: known_urls goes in, and
+    # every known URL that is still listed comes back in still_listed, so the job stays
+    # open without fetching its page again.
+    known_urls: set[str] = field(default_factory=set)
+    still_listed: set[str] = field(default_factory=set)
 
     def boards_for(self, ats: str) -> list[CompanyBoard]:
         return [b for b in self.boards if b.ats == ats]

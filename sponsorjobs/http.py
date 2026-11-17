@@ -128,6 +128,14 @@ class PoliteClient:
             return False
         return True
 
+    def sitemaps(self, url: str) -> list[str]:
+        """Sitemap URLs that the host's robots.txt advertises."""
+        try:
+            rules = self._rules(url)
+        except Exception:  # noqa: BLE001 - no robots.txt means no advertised sitemaps
+            return []
+        return [u for u in getattr(rules, "sitemaps", []) or [] if not is_blocked_url(u)]
+
     def close(self) -> None:
         self._client.close()
 

@@ -1,0 +1,40 @@
+{
+ "_comment": "Hand-written in the shape of api.smartrecruiters.com/v1/companies/{token}/postings",
+ "offset": 0,
+ "limit": 100,
+ "totalFound": 2,
+ "content": [
+  {
+   "id": "744000012345678",
+   "name": "Machine Learning Engineer",
+   "uuid": "u-1",
+   "refNumber": "REF1",
+   "company": {
+    "identifier": "AcmeGroup",
+    "name": "Acme Group"
+   },
+   "releasedDate": "2026-11-12T09:30:00.000Z",
+   "location": {
+    "city": "Dubai",
+    "region": "Dubai",
+    "country": "ae",
+    "remote": false
+   },
+   "ref": "https://api.smartrecruiters.com/v1/companies/AcmeGroup/postings/744000012345678"
+  },
+  {
+   "id": "744000099999999",
+   "name": "Data Engineer",
+   "company": {
+    "identifier": "AcmeGroup",
+    "name": "Acme Group"
+   },
+   "releasedDate": "2026-11-01T08:00:00.000Z",
+   "location": {
+    "city": "Munich",
+    "country": "de",
+    "remote": true
+   }
+  }
+ ]
+}

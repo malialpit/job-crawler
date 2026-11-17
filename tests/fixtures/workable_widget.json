@@ -1,0 +1,51 @@
+{
+ "_comment": "Hand-written in the shape of apply.workable.com/api/v1/widget/accounts/{token}?details=true",
+ "name": "Acme Data",
+ "description": "<p>We make data tools.</p>",
+ "jobs": [
+  {
+   "title": "Senior Data Engineer",
+   "shortcode": "A1B2C3D4E5",
+   "code": "",
+   "employment_type": "Full-time",
+   "telecommuting": false,
+   "department": "Engineering",
+   "url": "https://apply.workable.com/j/A1B2C3D4E5",
+   "shortlink": "https://apply.workable.com/j/A1B2C3D4E5",
+   "application_url": "https://apply.workable.com/j/A1B2C3D4E5/apply",
+   "published_on": "2026-11-10",
+   "created_at": "2026-11-09",
+   "country": "Netherlands",
+   "city": "Amsterdam",
+   "state": "North Holland",
+   "locations": [
+    {
+     "country": "Netherlands",
+     "countryCode": "NL",
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "hidden": false
+    }
+   ],
+   "description": "<p>Build pipelines in <strong>Python</strong> and Spark. We sponsor the highly skilled migrant visa.</p>"
+  },
+  {
+   "title": "Office Manager",
+   "shortcode": "Z9Y8X7W6V5",
+   "employment_type": "Full-time",
+   "telecommuting": true,
+   "url": "https://apply.workable.com/j/Z9Y8X7W6V5",
+   "published_on": "2026-10-01",
+   "country": "Germany",
+   "city": "Berlin",
+   "state": "Berlin",
+   "locations": [],
+   "description": "<p>Run the office.</p>"
+  },
+  {
+   "title": "",
+   "shortcode": "EMPTY00000",
+   "url": "https://apply.workable.com/j/EMPTY00000"
+  }
+ ]
+}

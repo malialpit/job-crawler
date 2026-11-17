@@ -18,6 +18,7 @@ _GENDER_MARKERS = re.compile(
     r"\((?:[mfwdxh]\s*[/|]\s*){1,3}[mfwdxh]\)|\(all genders?\)|\(gn\)|\bm/f/d\b|\bm/w/d\b"
     r"|\bf/m/d\b|\bf/m/x\b|\bm/f/x\b", re.I)
 _TITLE_SYNONYMS: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"\bbusiness develop\w*"), "bizdev"),      # before developer -> engineer
     (re.compile(r"\bsr\b\.?"), "senior"),
     (re.compile(r"\bjr\b\.?"), "junior"),
     (re.compile(r"\bml\b"), "machine learning"),

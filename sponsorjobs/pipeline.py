@@ -21,7 +21,7 @@ from .filters import Classifier, norm_title
 from .http import PoliteClient
 from .salary import extract_salary
 from .scoring import ScoreInput, score
-from .sources import SOURCE_TYPE, SOURCES
+from .sources import CRAWLED, SOURCE_TYPE, SOURCES
 from .sources.base import CompanyBoard, FetchContext, JobPosting, Salary
 from .sponsors import SponsorDirectory
 from .sponsors.matcher import normalise_name
@@ -105,7 +105,22 @@ def build_context(session: Session, settings: Settings, client: PoliteClient) ->
                 company_id=company.id, company=company.name, ats=company.ats or "custom",
                 token=company.ats_token or "", extra=company.extra(),
                 careers_url=company.careers_url))
+    ctx.known_urls = set(session.exec(
+        select(Job.url).where(Job.source.in_(CRAWLED), Job.is_active == True)  # noqa: E712
+    ).all())
     return ctx
+
+
+def touch_listed(session: Session, urls: set[str], now: datetime) -> int:
+    """Keep crawled jobs open while their page is still listed, without refetching it."""
+    touched = 0
+    for url in urls:
+        job = session.exec(select(Job).where(Job.url == url)).first()
+        if job is not None and job.is_active:
+            job.last_seen_at = now
+            session.add(job)
+            touched += 1
+    return touched
 
 
 # ------------------------------------------------------------------ store ---
@@ -280,6 +295,9 @@ def run_fetch(settings: Settings, client: PoliteClient,
                 stats.seed_raw += 1
                 stats.raw_by_company[posting.company] = \
                     stats.raw_by_company.get(posting.company, 0) + 1
+            if not posting.company.strip():
+                dropped["employer not named"] += 1      # nothing to check a register against
+                continue
             result = classifier.classify(posting.title, posting.location,
                                          posting.description, posting.country_code)
             if not result.keep:
@@ -296,6 +314,7 @@ def run_fetch(settings: Settings, client: PoliteClient,
     now = utcnow()
     with session_scope(settings) as session:
         store_postings(session, settings, kept, now, stats)
+        touch_listed(session, ctx.still_listed, now)
         stats.closed = close_missing(session, ctx, run_started, now)
 
     stats.dropped = dict(dropped.most_common())
