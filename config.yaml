@@ -98,7 +98,7 @@ seed_companies:
   - {name: Mollie, careers_url: "https://jobs.mollie.com"}
   - {name: bunq, careers_url: "https://careers.bunq.com"}
   - {name: Xebia, careers_url: "https://xebia.com/careers"}
-  - {name: Miro, careers_url: "https://miro.com/careers"}
+  - {name: Miro, careers_url: "https://miro.com/careers", aliases: [RealtimeBoard]}
   - {name: Optiver, careers_url: "https://optiver.com/working-at-optiver/career-opportunities"}
   - {name: IMC, careers_url: "https://www.imc.com/eu/search-careers", aliases: [IMC Trading]}
   - {name: Flow Traders, careers_url: "https://www.flowtraders.com/careers"}
