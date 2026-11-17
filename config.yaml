@@ -1,0 +1,160 @@
+# sponsorjobs configuration.
+# Edit freely. Anything you delete falls back to the defaults in sponsorjobs/config.py.
+
+# ---------------------------------------------------------------- targets ---
+# weight ranks leads with the same score (NL first) and is shown in the dashboard.
+regions:
+  NL:
+    weight: 0.6
+    country: Netherlands
+    country_codes: [NL, NLD]
+    names: [netherlands, the netherlands, nederland, holland]
+    cities: [amsterdam, rotterdam, utrecht, eindhoven, the hague, den haag, delft, veldhoven,
+             leiden, haarlem, groningen, nijmegen, arnhem, breda, tilburg, den bosch,
+             "'s-hertogenbosch", amstelveen, hoofddorp, schiphol, zaandam, almere, maastricht,
+             enschede, zwolle, apeldoorn, hilversum, amersfoort, diemen, zoetermeer]
+  DE:
+    weight: 0.2
+    country: Germany
+    country_codes: [DE, DEU]
+    names: [germany, deutschland]
+    cities: [berlin, munich, münchen, muenchen, hamburg, frankfurt, cologne, köln, koeln,
+             stuttgart, düsseldorf, dusseldorf, duesseldorf, leipzig, dresden, nuremberg,
+             nürnberg, karlsruhe, hannover, hanover, bonn, mannheim, heidelberg, walldorf,
+             dortmund, essen, bremen, aachen, darmstadt, potsdam, wiesbaden, mainz, münster,
+             bavaria, bayern, hesse, hessen, baden-württemberg, north rhine-westphalia]
+  AE:
+    weight: 0.2
+    country: United Arab Emirates
+    country_codes: [AE, ARE, UAE]
+    names: [united arab emirates, uae, u.a.e., emirates]
+    cities: [dubai, abu dhabi, sharjah, ajman, ras al khaimah, fujairah, al ain]
+
+# A job is kept when its title contains every word of one of these (any order).
+# "python" may also come from the description.
+titles:
+  - senior data engineer
+  - data engineer
+  - analytics engineer
+  - AI engineer
+  - LLM engineer
+  - machine learning engineer
+  - backend engineer python
+  - solutions engineer
+  - forward deployed engineer
+
+# At least one of these must appear in the title or description.
+must_have_any: [python, pyspark, databricks, spark, airflow, snowflake, fastapi, django,
+                kafka, langchain, llm]
+
+# Plain entries are matched against the title (with common synonyms, e.g. intern also
+# catches internship and stagiair). "dutch required" and "german required (C1)" are
+# language rules: they read the description and also drop postings written in that
+# language. "no sponsorship" drops postings that say they will not sponsor a visa.
+exclude:
+  - intern
+  - junior
+  - working student
+  - dutch required
+  - german required (C1)
+  - no sponsorship
+
+# Freshness threshold for scoring check 3. Older jobs are still stored (repost detection
+# needs the history) but lose the freshness point.
+max_age_days: 30
+repost_window_days: 60
+
+# Gross salary floors used by scoring check 4. null means no floor for that region.
+salary_floor:
+  NL: {amount: 4357, period: month, currency: EUR}
+  DE: {amount: 45934, period: year, currency: EUR}
+  AE: null
+# Dutch annual salaries normally include the 8% holiday allowance; the IND threshold is
+# monthly and excludes it. 12.96 = 12 months x 1.08.
+nl_annual_to_monthly_divisor: 12.96
+
+# Shown on each lead as supporting evidence and used as EURES search terms.
+sponsor_keywords: [relocation, visa sponsorship, highly skilled migrant, 30% ruling,
+                   blue card, visa-sponsoring]
+
+# ---------------------------------------------------------------- scoring ---
+sponsor_match_threshold: 90
+# Spec: an NL job scores the sponsor point on an IND match or a UK register match.
+# Set to false to require the IND register for NL jobs.
+uk_register_counts_for_nl: true
+
+# ---------------------------------------------------------- seed companies ---
+# `sponsorjobs init` finds each board token by probing the ATS APIs and reading the
+# careers page, then stores it in the Company table. Nothing here hardcodes a token.
+#   careers_url  where discovery looks for ATS links; also used by the careers_sitemap source
+#   aliases      other names to try: brand variants and the legal name on the IND register
+seed_companies:
+  - {name: Databricks, careers_url: "https://www.databricks.com/company/careers"}
+  - {name: Booking.com, careers_url: "https://jobs.booking.com/booking/jobs"}
+  - {name: Adyen, careers_url: "https://careers.adyen.com"}
+  - {name: Picnic, careers_url: "https://jobs.picnic.app/en"}
+  - {name: Elastic, careers_url: "https://www.elastic.co/careers", aliases: [Elasticsearch]}
+  - {name: ASML, careers_url: "https://www.asml.com/en/careers"}
+  - {name: Mollie, careers_url: "https://jobs.mollie.com"}
+  - {name: bunq, careers_url: "https://careers.bunq.com"}
+  - {name: Xebia, careers_url: "https://xebia.com/careers"}
+  - {name: Miro, careers_url: "https://miro.com/careers"}
+  - {name: Optiver, careers_url: "https://optiver.com/working-at-optiver/career-opportunities"}
+  - {name: IMC, careers_url: "https://www.imc.com/eu/search-careers", aliases: [IMC Trading]}
+  - {name: Flow Traders, careers_url: "https://www.flowtraders.com/careers"}
+  - {name: ING, careers_url: "https://careers.ing.com"}
+  - {name: ABN AMRO, careers_url: "https://www.werkenbijabnamro.nl"}
+  - {name: Rabobank, careers_url: "https://rabobank.jobs"}
+  - {name: bol, careers_url: "https://careers.bol.com", aliases: [bol.com]}
+  - {name: Coolblue, careers_url: "https://www.careersatcoolblue.com"}
+  - {name: Catawiki, careers_url: "https://www.catawiki.com/en/careers"}
+  - {name: Backbase, careers_url: "https://www.backbase.com/careers"}
+  - {name: Dept, careers_url: "https://www.deptagency.com/careers"}
+  - {name: Schuberg Philis, careers_url: "https://schubergphilis.com/en/careers"}
+
+# ---------------------------------------------------------------- sources ---
+sources:
+  greenhouse: {enabled: true}
+  lever: {enabled: true}
+  # api.smartrecruiters.com/robots.txt disallows every agent, so this stays off.
+  smartrecruiters: {enabled: false}
+  workable: {enabled: true}
+  relocate_me: {enabled: true, max_pages: 40}
+  eures: {enabled: true, max_results: 100}
+  careers_sitemap: {enabled: true, max_pages: 60}
+
+# ------------------------------------------------------------- compliance ---
+http:
+  rate_limit_seconds: 1.0      # minimum gap between two requests to the same host
+  timeout_seconds: 30
+  max_retries: 2
+
+# --------------------------------------------------------------- drafting ---
+drafting:
+  model: claude-opus-5-5
+  effort: high
+  # Ground truth for the cover letter. Files that do not exist are skipped, so
+  # CONTEXT_abroad_job_search.md is picked up as soon as you drop it in the repo root.
+  context_files:
+    - CONTEXT_abroad_job_search.md
+    - "/Users/alpitmali/Windows/Windows E/latex template/resume_eu.tex"
+    - "/Users/alpitmali/Windows/Windows E/latex template/resume_uae.tex"
+  cover_templates:
+    NL: templates/cover_nl.tex
+    DE: templates/cover_de.tex
+    AE: templates/cover_ae.tex
+  # pdflatex is tried first; tectonic is used when pdflatex is not installed.
+  latex_engines: [pdflatex, tectonic]
+
+# ---------------------------------------------------------------- tracker ---
+tracker:
+  workbook: Visa_Sponsor_Application_Guide.xlsx
+  sheet: Application Log
+  followup_days: 7
+
+# --------------------------------------------------------------- schedule ---
+# Used by `sponsorjobs run --daemon`.
+schedule:
+  hour: 8
+  minute: 0
+  timezone: Asia/Kolkata

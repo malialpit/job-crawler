@@ -1,0 +1,71 @@
+# Copy to profile.yaml (gitignored) and fill in.
+# Any value that starts with PLACEHOLDER is never typed into a form; prefill lists it
+# under "needs your input" instead.
+
+name: PLACEHOLDER full name
+first_name: PLACEHOLDER
+last_name: PLACEHOLDER
+email: PLACEHOLDER you@example.com        # also used in the User-Agent of every request
+phone: PLACEHOLDER +00 0000000000
+location: PLACEHOLDER City, Country
+city: PLACEHOLDER
+country: PLACEHOLDER
+nationality: PLACEHOLDER
+linkedin: PLACEHOLDER https://www.linkedin.com/in/you/
+github: PLACEHOLDER https://github.com/you
+website: https://www.alpitmali.com
+headline: PLACEHOLDER one line under your name
+current_title: PLACEHOLDER
+current_company: PLACEHOLDER
+years_experience: PLACEHOLDER
+
+# The CV uploaded by prefill, chosen by the lead's region.
+cv:
+  NL: PLACEHOLDER /path/to/resume_nl.pdf
+  DE: PLACEHOLDER /path/to/resume_de.pdf
+  AE: PLACEHOLDER /path/to/resume_ae.pdf
+
+work_authorisation:
+  requires_sponsorship: yes
+  authorised_without_sponsorship: no
+  eligible_hsm_under_30: yes
+  notice_period: 30 days
+  willing_to_relocate: yes
+
+# Matched against the label text of each form question (case-insensitive regex).
+# kind: short goes into inputs, selects and radio groups; kind: long goes into text
+# areas and is highlighted in yellow for review.
+standard_answers:
+  - key: requires_sponsorship
+    patterns: ['require.{0,40}(sponsor|visa|work permit)', 'sponsorship.{0,30}(require|need)',
+               'need.{0,30}(sponsor|visa)']
+    answer: "Yes"
+  - key: authorised_to_work
+    patterns: ['(authori[sz]ed|eligible|entitled|permitted|right|legally allowed).{0,30}work']
+    answer: "No"
+  - key: notice_period
+    patterns: ['notice period', 'when (can|could) you start', 'earliest start', 'availability']
+    answer: 30 days
+  - key: salary_expectation
+    patterns: ['salary expect', 'expected (salary|compensation)', 'compensation expect',
+               'desired (salary|compensation)']
+    answer: PLACEHOLDER
+  - key: heard_about
+    patterns: ['how did you (hear|find|learn)', 'where did you (hear|find)', 'source of application']
+    answer: Company careers page
+  - key: relocate
+    patterns: ['willing to relocate', 'open to relocat']
+    answer: "Yes"
+  - key: why_company
+    kind: long
+    patterns: ['why (do you want|would you like|are you interested)', 'why .{0,40}(us|this role|this company)',
+               'what (attracts|interests|excites) you', 'motivation']
+    answer: "I am applying for the {role} position at {company} because {hook}."
+  - key: sponsorship_statement
+    kind: long
+    patterns: ['(visa|work permit|immigration|sponsorship).{0,60}(status|details|situation|explain|describe)',
+               'anything else', 'additional information']
+    answer:
+      NL: PLACEHOLDER
+      DE: PLACEHOLDER
+      AE: PLACEHOLDER

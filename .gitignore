@@ -1,0 +1,32 @@
+# Runtime data: sqlite db, cached registers, generated PDFs, browser profile
+data/*
+!data/.gitkeep
+
+# Personal details (phone, email, sponsorship answers). Copy profile.example.yaml to profile.yaml.
+profile.yaml
+
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# LaTeX build leftovers
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Excel lock files
+~$*.xlsx
