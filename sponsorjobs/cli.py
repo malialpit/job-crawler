@@ -176,5 +176,185 @@ def init(
         discover_ats_tokens(settings, client, rediscover=rediscover)
 
 
+def _print_fetch(stats) -> None:  # noqa: ANN001 - pipeline.FetchStats
+    console.print(f"[bold]Fetch[/bold]: {stats.raw:,} postings read, {stats.relevant:,} "
+                  f"match your targets ({stats.new} new, {stats.updated} changed, "
+                  f"{stats.reposts} reposts, {stats.closed} closed)")
+    for source, raw in stats.raw_by_source.items():
+        console.print(f"  {source:16s} {raw:6,d} read  {stats.relevant_by_source.get(source, 0):4d} kept",
+                      highlight=False)
+    for source, why in stats.skipped_sources.items():
+        console.print(f"  {source:16s} [dim]skipped: {why}[/dim]", highlight=False)
+    console.print(f"  Seed companies: {stats.seed_raw:,} postings read, "
+                  f"{stats.seed_relevant} match your targets")
+    if stats.dropped:
+        top = ", ".join(f"{reason} {count:,}" for reason, count in list(stats.dropped.items())[:6])
+        console.print(f"  [dim]Dropped: {top}[/dim]", highlight=False)
+    for warning in stats.warnings:
+        console.print(f"  [yellow]warning[/yellow] {warning}", highlight=False)
+
+
+def _print_score(stats) -> None:  # noqa: ANN001 - pipeline.ScoreStats
+    from .scoring import APPLY, APPLY_WITH_REFERRAL, SKIP
+
+    console.print(f"[bold]Score[/bold]: {stats.scored} openings scored "
+                  f"({stats.created} new leads, {stats.updated} refreshed)")
+    console.print(f"  Leads now: apply {stats.by_decision.get(APPLY, 0)}, apply with referral "
+                  f"{stats.by_decision.get(APPLY_WITH_REFERRAL, 0)}, "
+                  f"skip {stats.by_decision.get(SKIP, 0)}", highlight=False)
+
+
+def print_leads(settings: Settings, *, min_score: int = 0, limit: int = 15,
+                include_closed: bool = False) -> int:
+    """Leads sorted by score, then region weight. Returns how many were shown."""
+    from .db import Job, Lead
+    from .scoring import DECISION_LABELS
+
+    with session_scope(settings) as session:
+        rows = session.exec(
+            select(Lead, Job).where(Lead.job_id == Job.id, Lead.score >= min_score)
+            .order_by(Lead.rank.desc(), Job.posted_at.desc())
+        ).all()
+    rows = [(lead, job) for lead, job in rows if include_closed or job.is_active]
+    if not rows:
+        console.print("No leads yet. Run `sponsorjobs fetch` and `sponsorjobs score`.")
+        return 0
+    console.print(f"[bold]Leads[/bold] (score {min_score}+, best first)")
+    for lead, job in rows[:limit]:
+        colour = {"apply": "green", "apply_with_referral": "cyan", "skip": "dim"}[lead.decision]
+        pending = sum(1 for r in lead.reason_list() if r.get("pending"))
+        # What the score becomes once the manual checks are confirmed in the dashboard.
+        note = f"  [yellow]({lead.score + pending} if confirmed)[/yellow]" if pending else ""
+        console.print(
+            f"  #{lead.id:<4d} [{colour}]{lead.score}/7 {DECISION_LABELS[lead.decision]:19s}"
+            f"[/{colour}] {job.region} {job.company_name[:14]:14s} {job.title[:40]}{note}",
+            highlight=False, soft_wrap=True)
+    if len(rows) > limit:
+        console.print(f"  ... and {len(rows) - limit} more (see the dashboard)")
+    return min(len(rows), limit)
+
+
+@app.command()
+def fetch(
+    source: list[str] = typer.Option(None, "--source", "-s",
+                                     help="Only run this source (repeatable)."),
+) -> None:
+    """Run all sources, upsert jobs, dedupe by url and (company, title, region)."""
+    from .pipeline import run_fetch
+
+    settings = get_settings()
+    init_db(settings)
+    with PoliteClient(settings) as client:
+        with console.status("Fetching ..."):
+            stats = run_fetch(settings, client, only=source or None)
+    _print_fetch(stats)
+
+
+@app.command()
+def score(
+    rescore_all: bool = typer.Option(False, "--all", help="Re-score every opening, not "
+                                     "just new or changed ones."),
+) -> None:
+    """Score unscored jobs and create leads."""
+    from .pipeline import run_score
+
+    settings = get_settings()
+    init_db(settings)
+    with console.status("Scoring ..."):
+        stats = run_score(settings, rescore_all=rescore_all)
+    _print_score(stats)
+    print_leads(settings, min_score=5)
+
+
+@app.command()
+def leads(
+    min_score: int = typer.Option(0, "--min-score", "-m", help="Lowest score to show."),
+    limit: int = typer.Option(30, "--limit", "-n"),
+    include_closed: bool = typer.Option(False, "--closed", help="Include closed postings."),
+) -> None:
+    """List leads with their ids, best first."""
+    settings = get_settings()
+    init_db(settings)
+    print_leads(settings, min_score=min_score, limit=limit, include_closed=include_closed)
+
+
+@app.command()
+def show(lead_id: int = typer.Argument(..., help="Lead id from `sponsorjobs leads`.")) -> None:
+    """Show one lead with the reason behind every point."""
+    from .db import Job, Lead
+    from .scoring import DECISION_LABELS, LABELS
+
+    settings = get_settings()
+    with session_scope(settings) as session:
+        lead = session.get(Lead, lead_id)
+        if lead is None:
+            console.print(f"[red]No lead with id {lead_id}.[/red]")
+            raise typer.Exit(1)
+        job = session.get(Job, lead.job_id)
+    console.print(f"[bold]#{lead.id} {job.title}[/bold] at {job.company_name} "
+                  f"({job.region}, {job.location})", highlight=False)
+    console.print(f"  {lead.score}/7  {DECISION_LABELS[lead.decision]}   status: {lead.status}"
+                  f"{'' if job.is_active else '   [red]posting closed[/red]'}", highlight=False)
+    console.print(f"  {job.url}", highlight=False)
+    posted = f"{job.posted_at:%d %b %Y}" if job.posted_at else "unknown"
+    console.print(f"  source: {job.source} ({job.source_type})   posted: {posted}",
+                  highlight=False)
+    for reason in lead.reason_list():
+        mark = "[green]+1[/green]" if reason["points"] else "[red] 0[/red]"
+        manual = " [yellow](manual)[/yellow]" if reason["mode"] == "manual" else ""
+        console.print(f"  {mark} {LABELS.get(reason['name'], reason['name'])}{manual}: "
+                      f"{reason['detail']}", highlight=False, soft_wrap=True)
+
+
+def run_once(settings: Settings) -> None:
+    """One daily pass: refresh registers if due, fetch, score."""
+    from .pipeline import run_fetch, run_score
+
+    init_db(settings)
+    sync_seed_companies(settings)
+    with PoliteClient(settings) as client:
+        refresh_sponsor_registers(settings, client)
+        with console.status("Fetching ..."):
+            fetch_stats = run_fetch(settings, client)
+    _print_fetch(fetch_stats)
+    with console.status("Scoring ..."):
+        score_stats = run_score(settings)
+    _print_score(score_stats)
+    print_leads(settings, min_score=5)
+
+
+@app.command()
+def run(
+    daemon: bool = typer.Option(False, "--daemon", help="Stay running and repeat every day "
+                                "at the time set under `schedule` in config.yaml."),
+) -> None:
+    """fetch + score. Meant for a daily cron at 08:00 IST."""
+    settings = get_settings()
+    if not daemon:
+        run_once(settings)
+        return
+
+    from apscheduler.schedulers.blocking import BlockingScheduler
+    from apscheduler.triggers.cron import CronTrigger
+
+    cfg = settings.schedule
+    scheduler = BlockingScheduler(timezone=cfg.timezone)
+
+    def job() -> None:
+        try:
+            run_once(settings)
+        except Exception as exc:  # noqa: BLE001 - keep the scheduler alive for tomorrow
+            console.print(f"[red]Daily run failed:[/red] {type(exc).__name__}: {exc}")
+
+    scheduler.add_job(job, CronTrigger(hour=cfg.hour, minute=cfg.minute, timezone=cfg.timezone),
+                      id="daily-run", misfire_grace_time=3600, coalesce=True)
+    console.print(f"Scheduler running: daily at {cfg.hour:02d}:{cfg.minute:02d} "
+                  f"{cfg.timezone}. Ctrl+C to stop.")
+    try:
+        scheduler.start()
+    except (KeyboardInterrupt, SystemExit):
+        console.print("Scheduler stopped.")
+
+
 if __name__ == "__main__":
     app()
