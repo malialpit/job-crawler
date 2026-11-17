@@ -375,6 +375,21 @@ def prefill(lead_id: int = typer.Argument(..., help="Lead id from `sponsorjobs l
         raise typer.Exit(1) from exc
 
 
+@app.command()
+def dashboard(port: int = typer.Option(8501, help="Port for the local Streamlit server.")) -> None:
+    """Launch the Streamlit dashboard."""
+    import subprocess
+    import sys
+
+    from .config import ROOT
+
+    app_path = ROOT / "dashboard" / "app.py"
+    console.print(f"Dashboard on http://localhost:{port} (Ctrl+C to stop)")
+    subprocess.run([sys.executable, "-m", "streamlit", "run", str(app_path),
+                    "--server.port", str(port), "--server.headless", "true",
+                    "--browser.gatherUsageStats", "false"], check=False)
+
+
 def run_once(settings: Settings) -> None:
     """One daily pass: refresh registers if due, fetch, score."""
     from .pipeline import run_fetch, run_score
