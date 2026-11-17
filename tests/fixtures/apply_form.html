@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Apply: Senior Data Engineer</title></head>
+<body>
+<!-- A test form in the shape of a Greenhouse application. Labels are attached in several
+     different ways on purpose; the ids are meaningless so only label text can map them. -->
+<h1>Senior Data Engineer</h1>
+<form id="application" action="/submit-application" method="post"
+      onsubmit="window.__submitted = true; return false;">
+  <div class="field"><label for="a1">First Name *</label><input id="a1" type="text" required></div>
+  <div class="field"><label for="a2">Last Name *</label><input id="a2" type="text" required></div>
+  <div class="field"><label>Email <input id="a3" type="email" required></label></div>
+  <div class="field"><input id="a4" type="tel" aria-label="Phone"></div>
+  <div class="field"><span id="lbl5">LinkedIn Profile</span><input id="a5" aria-labelledby="lbl5"></div>
+  <div class="field"><label for="a6">Website</label><input id="a6" type="url"></div>
+  <div class="field"><label for="a7">Current company</label><input id="a7" value="Prefilled Ltd"></div>
+  <div class="field"><label for="loc">Location (City) *</label>
+    <input id="loc" role="combobox" aria-autocomplete="list" aria-controls="loc-list" required>
+    <div id="loc-list" role="listbox"></div></div>
+  <div class="field">
+    <label for="cv">Resume/CV *</label>
+    <input id="cv" type="file" required style="display:none">
+    <button type="button" onclick="window.__attachClicked = true">Attach</button>
+  </div>
+  <div class="field">
+    <label for="q1">Will you now or in the future require visa sponsorship to work in the Netherlands? *</label>
+    <select id="q1" required>
+      <option value="">Please select</option>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select>
+  </div>
+  <fieldset>
+    <legend>Are you legally authorised to work in the Netherlands? *</legend>
+    <label><input type="radio" name="auth" value="y" required> Yes</label>
+    <label><input type="radio" name="auth" value="n"> No</label>
+  </fieldset>
+  <div class="field"><label for="q2">What is your notice period?</label><input id="q2"></div>
+  <div class="field"><label for="q3">Why do you want to work at Adyen? *</label>
+    <textarea id="q3" required></textarea></div>
+  <div class="field"><label for="q4">What are your salary expectations? *</label><input id="q4" required></div>
+  <div class="field"><label for="q5">Favourite colour? *</label><input id="q5" required></div>
+  <div class="field"><label><input type="checkbox" id="c1" required> I agree to the privacy policy *</label></div>
+  <input type="password" aria-label="Password" id="pw">
+  <button type="submit" id="submit" onclick="window.__submitClicked = true">Submit application</button>
+  <button type="button" onclick="window.__applyClicked = true">Apply now</button>
+</form>
+<script>
+  // A type-ahead like Greenhouse's: options appear only after real key presses.
+  const places = ["Surat, Gujarat, India", "Suratgarh, Rajasthan, India", "Amsterdam, Netherlands"];
+  const loc = document.getElementById("loc"), list = document.getElementById("loc-list");
+  loc.addEventListener("keyup", () => {
+    const q = loc.value.toLowerCase().split(",")[0].trim();
+    list.innerHTML = "";
+    if (!q) return;
+    for (const place of places.filter(p => p.toLowerCase().startsWith(q))) {
+      const o = document.createElement("div");
+      o.setAttribute("role", "option"); o.textContent = place;
+      o.addEventListener("click", () => { loc.value = place; loc.dataset.chosen = place; list.innerHTML = ""; });
+      list.appendChild(o);
+    }
+  });
+</script>
+</body>
+</html>

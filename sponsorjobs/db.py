@@ -113,6 +113,10 @@ class Job(SQLModel, table=True):
     dedupe_key: str = Field(index=True)
     repost_of: int | None = None               # earlier Job with the same dedupe key
     scored_at: datetime | None = None
+    extra: str = "{}"                          # JSON from the source, e.g. the board token
+
+    def extra_data(self) -> dict[str, Any]:
+        return loads(self.extra, {})
 
     def signals(self) -> list[str]:
         return loads(self.sponsor_signals, [])
@@ -175,7 +179,34 @@ def get_engine(settings: Settings | None = None) -> Engine:
 def init_db(settings: Settings | None = None) -> Engine:
     engine = get_engine(settings)
     SQLModel.metadata.create_all(engine)
+    _add_missing_columns(engine)
     return engine
+
+
+def _add_missing_columns(engine: Engine) -> None:
+    """Tiny migration: add columns that newer versions of a table have gained.
+
+    create_all() never alters an existing table, so a database made by an older
+    version would otherwise miss them.
+    """
+    from sqlalchemy import inspect, text
+
+    inspector = inspect(engine)
+    with engine.begin() as conn:
+        for table in SQLModel.metadata.sorted_tables:
+            if not inspector.has_table(table.name):
+                continue
+            present = {c["name"] for c in inspector.get_columns(table.name)}
+            for column in table.columns:
+                if column.name in present:
+                    continue
+                kind = column.type.compile(dialect=engine.dialect)
+                default = ""
+                if column.default is not None and getattr(column.default, "is_scalar", False):
+                    value = column.default.arg
+                    default = f" DEFAULT {value!r}" if isinstance(value, str) else \
+                        f" DEFAULT {int(value)}" if isinstance(value, bool | int) else ""
+                conn.execute(text(f'ALTER TABLE "{table.name}" ADD COLUMN "{column.name}" {kind}{default}'))
 
 
 @contextmanager

@@ -358,6 +358,23 @@ def draft(lead_id: int = typer.Argument(..., help="Lead id from `sponsorjobs lea
                       " (drafted from the CV only)", highlight=False)
 
 
+@app.command()
+def prefill(lead_id: int = typer.Argument(..., help="Lead id from `sponsorjobs leads`.")) -> None:
+    """Open the form in Chromium, fill it, upload the CV, stop before Submit."""
+    from .prefill import run_prefill
+
+    settings = get_settings()
+    init_db(settings)
+    console.print("[bold]sponsorjobs never submits.[/bold] It fills the form and stops; you "
+                  "review it and click Submit yourself.")
+    try:
+        run_prefill(lead_id, settings, get_profile(), out=lambda m: console.print(m, highlight=False,
+                                                                                 soft_wrap=True))
+    except RuntimeError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(1) from exc
+
+
 def run_once(settings: Settings) -> None:
     """One daily pass: refresh registers if due, fetch, score."""
     from .pipeline import run_fetch, run_score

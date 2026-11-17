@@ -175,6 +175,7 @@ def _apply(job: Job, posting: JobPosting, region: str, matched_title: str | None
         "sponsor_signals": dumps(signals),
         "matched_title": matched_title,
         "dedupe_key": dedupe_key(company.norm_name, posting.title, region),
+        "extra": dumps({k: v for k, v in (posting.extra or {}).items() if v not in (None, "", [])}),
     }
     changed = any(getattr(job, k) != v for k, v in new.items())
     for k, v in new.items():
