@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import typer
 from rich.console import Console
 from rich.table import Table
@@ -388,6 +390,59 @@ def dashboard(port: int = typer.Option(8501, help="Port for the local Streamlit 
     subprocess.run([sys.executable, "-m", "streamlit", "run", str(app_path),
                     "--server.port", str(port), "--server.headless", "true",
                     "--browser.gatherUsageStats", "false"], check=False)
+
+
+@app.command()
+def applied(
+    lead_id: int = typer.Argument(..., help="Lead id from `sponsorjobs leads`."),
+    note: str = typer.Option("", "--note", "-n", help="Anything worth remembering."),
+) -> None:
+    """Log that you applied (after clicking Submit yourself); follow-up date +7 days."""
+    from . import tracker
+
+    settings = get_settings()
+    init_db(settings)
+    try:
+        logged = tracker.mark_applied(settings, lead_id, note)
+    except ValueError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(1) from exc
+    console.print(f"[green]Logged[/green] #{lead_id} {logged.job.title} at {logged.job.company_name}. "
+                  f"Follow up on {logged.application.followup_due:%a %d %b %Y}.", highlight=False)
+    if logged.sync:
+        colour = "dim" if logged.sync.status in ("written", "nothing") else "yellow"
+        console.print(f"  [{colour}]{logged.sync.message}[/{colour}]", highlight=False)
+
+
+@app.command()
+def followups(
+    show_all: bool = typer.Option(False, "--all", help="Also list follow-ups not due yet."),
+    done: int = typer.Option(None, "--done", help="Mark the follow-up for this lead id as sent."),
+) -> None:
+    """List follow-ups that are due (7 days after applying)."""
+    from . import tracker
+
+    settings = get_settings()
+    init_db(settings)
+    if done is not None:
+        ok = tracker.mark_followup_done(settings, done)
+        console.print(f"Follow-up for #{done} marked as sent." if ok else
+                      f"[red]No application logged for lead #{done}.[/red]")
+    items = tracker.followups(settings, include_upcoming=show_all)
+    today = utcnow().date()
+    if not items:
+        console.print("No follow-ups due." if not show_all else "No open follow-ups.")
+    for item in items:
+        app_ = item.application
+        state = "due" if app_.followup_due <= today else "upcoming"
+        console.print(f"  #{item.lead.id:<4d} {app_.followup_due:%d %b} {state:8s} "
+                      f"{item.job.company_name[:16]:16s} {item.job.title[:40]}", highlight=False)
+        note_file = Path(item.lead.draft_dir or "") / "followup_note.txt"
+        if item.lead.draft_dir and note_file.exists():
+            console.print(f"         note: {note_file}", highlight=False)
+    sync = tracker.sync_xlsx(settings)
+    if sync.status not in ("nothing",):
+        console.print(f"  [dim]{sync.message}[/dim]", highlight=False)
 
 
 def run_once(settings: Settings) -> None:

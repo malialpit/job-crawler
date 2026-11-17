@@ -194,8 +194,10 @@ else:
         note = st.text_input("Note for the log", key=f"note-{lead_id}")
         if st.button("Mark applied", type="primary", use_container_width=True):
             logged = tracker.mark_applied(settings, lead_id, note)
-            message = getattr(tracker, "sync_message", lambda: "")()
-            st.success(f"Logged. Follow up on {logged.application.followup_due:%d %b %Y}. {message}")
+            st.success(f"Logged. Follow up on {logged.application.followup_due:%d %b %Y}.")
+            if logged.sync:
+                (st.caption if logged.sync.status in ("written", "nothing") else st.warning)(
+                    logged.sync.message)
         if st.button("Skip", use_container_width=True):
             tracker.mark_skipped(settings, lead_id)
             st.rerun()
