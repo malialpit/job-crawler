@@ -152,6 +152,7 @@ def discover_ats_tokens(settings: Settings, client: PoliteClient, *,
 # --------------------------------------------------------------- commands ---
 
 
+
 @app.command()
 def init(
     refresh: bool = typer.Option(False, "--refresh",
